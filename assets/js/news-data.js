@@ -8,7 +8,7 @@
  * - Phoronix, Kernel.org (Linux & Systems Architecture)
  * - Ars Technica, The Register (Enterprise Cloud & Networking)
  * 
- * Last Editorial Sync: December 11, 2026 05:26:43 UTC
+ * Last Editorial Sync: December 12, 2026 05:19:37 UTC
  */
 
 const NEWS_DATA = [
@@ -16,8 +16,8 @@ const NEWS_DATA = [
     "id": "slcert-national-cybersecurity-advisory-critical-infrastructure",
     "title": "Sri Lanka CERT Issues National Advisory on Critical Windows & Linux Endpoint Security",
     "category": "Cybersecurity",
-    "date": "December 11, 2026",
-    "isoDate": "2026-12-11",
+    "date": "December 12, 2026",
+    "isoDate": "2026-12-12",
     "readTime": "3 min read",
     "author": "National Incident Coordination",
     "source": "Sri Lanka CERT | CC",
@@ -38,8 +38,8 @@ const NEWS_DATA = [
     "id": "colombo-tech-city-subsea-cable-digital-infrastructure-expansion",
     "title": "Sri Lanka Expands South Asian Cloud Gateway with Direct High-Capacity Subsea Cable Hub",
     "category": "Cloud & Enterprise IT",
-    "date": "December 10, 2026",
-    "isoDate": "2026-12-10",
+    "date": "December 11, 2026",
+    "isoDate": "2026-12-11",
     "readTime": "4 min read",
     "author": "Telecommunications Regulatory Authority",
     "source": "Colombo Tech Authority",
@@ -60,8 +60,8 @@ const NEWS_DATA = [
     "id": "cbsl-fintech-zero-trust-endpoint-directive-2026",
     "title": "Central Bank of Sri Lanka Mandates Strict Host-Level Firewall & Telemetry Auditing",
     "category": "Cybersecurity",
-    "date": "December 10, 2026",
-    "isoDate": "2026-12-10",
+    "date": "December 11, 2026",
+    "isoDate": "2026-12-11",
     "readTime": "3 min read",
     "author": "Payments & Settlements Dept",
     "source": "CBSL FinTech Oversight",
@@ -82,8 +82,8 @@ const NEWS_DATA = [
     "id": "sri-lanka-national-digital-identity-data-privacy-safeguards",
     "title": "Sri Lanka Enacts Enhanced Data Protection Compliance for Digital Public Infrastructure",
     "category": "Cybersecurity",
-    "date": "December 09, 2026",
-    "isoDate": "2026-12-09",
+    "date": "December 10, 2026",
+    "isoDate": "2026-12-10",
     "readTime": "3 min read",
     "author": "Data Protection Authority",
     "source": "DPA Sri Lanka",
@@ -101,8 +101,8 @@ const NEWS_DATA = [
     "content": "\n          <p>The Data Protection Authority of Sri Lanka has published its comprehensive operational guidelines for enterprise data processors under the provisions of the Personal Data Protection Act (PDPA).</p>\n          \n          <h2>Workstation Privacy &amp; Offline Storage</h2>\n          <p>Organizations managing customer archives are strongly encouraged to deploy local offline backup solutions, eliminating unnecessary cloud exposure and safeguarding confidential user records through client-side encryption.</p>\n        "
   },
   {
-    "id": "microsoft-releases-emergency-patch-for-another-actively",
-    "title": "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw",
+    "id": "hackers-exploit-critical-vite-flaw-to-deploy-havoc-via-",
+    "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
     "category": "Cybersecurity",
     "date": "December 11, 2026",
     "isoDate": "2026-12-11",
@@ -110,20 +110,20 @@ const NEWS_DATA = [
     "author": "The Hacker News Editorial",
     "source": "The Hacker News",
     "location": "San Francisco, California, USA",
-    "sourceUrl": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0N1RarECg1iKg_zhxux6MvAZ-3PdcsuEkCxMlcH8J9SYKQ5VMZru_7Ju85YP1n69L5adnUWVTA08y7YH4eTGrvNM0cKAFBbf61J5z5X-CyReLhPcvNSbabSFVgn_UeiPwPm8jj6CQkrULROqO35XJiRyYWcBpEWvY4czkNQ387_grwAkRrjaGex_opHrw/s1600/ms-iis.jpg",
+    "sourceUrl": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjHzLccaeMiFEydMi0zcLp1kFH1LYL2oJzw_RRfkejoztyiwIV68HPOBY46o3ixtGhyphenhyphenp3EUWGt8JJmFX4HZlfkBBWuIasCil4J_X7IVVSPVGx2qApUlLtgPuaVIu3wy2SMVibz_FBY_c2O_iclrSlTG7i-QHIYECES9LfpKP9mm3t2QcDnNiQEKBfYGxVzF/s1600/vite.jpg",
     "featured": false,
-    "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper res...",
+    "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question...",
     "tags": [
       "Cybersecurity",
       "The Hacker News",
       "Global Tech"
     ],
-    "content": "\n                      <p>Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence. &quot;Successful exploitation requires an affected application to use ASP.NET Forms</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>The Hacker News</em> in San Francisco, California, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on The Hacker News &rarr;\n                        </a>\n                      </div>\n                    "
+    "content": "\n                      <p>Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>The Hacker News</em> in San Francisco, California, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on The Hacker News &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
-    "id": "critical-fortinet-flaw-allowing-unauthenticated-code-ex",
-    "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+    "id": "hackers-begin-probing-microsoft-iis2bleed-flaw-as-nemes",
+    "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
     "category": "Cybersecurity",
     "date": "December 11, 2026",
     "isoDate": "2026-12-11",
@@ -131,184 +131,205 @@ const NEWS_DATA = [
     "author": "The Hacker News Editorial",
     "source": "The Hacker News",
     "location": "San Francisco, California, USA",
-    "sourceUrl": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJtjpJkItEOOfW_eIoZxHaHMo3JyUIb8XNeAJ5oGRn-pOVdr6x7GOiG0e_lcbYVEjxybKm9J5oXAZ5qxKlCHTdZ0prvzRDK_JYTHFMDOkeSzHNwnMsezPH3Ibqcthf5PC_IIyZ8tltlaScDckMl0gKCkW-zVT52afn14aGd4Zap-7mwkkOlhYp-pKj50O7/s1600/forti.jpg",
+    "sourceUrl": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0Cj8SE-sjfhYYrAFk7M_C2UdvXFNRAUzcHcDTB0fSjUdUiMFQqTO0Itz1ZniRESQV2xq50m-dBawmTR263eNmLyNO6XNL7nsRsofYxBHLgrTXlSMNAjUdNNZ88VgM90J1WdtamWql9JcUA6N_O9QEH_bMDOyfDL6ctlAzsswWGr2jRs9gkkhF8X9OPsDs/s1600/iis2bleed-hack.jpg",
     "featured": false,
-    "summary": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface. ...",
+    "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots. The vulnerabilit...",
     "tags": [
       "Cybersecurity",
       "The Hacker News",
       "Global Tech"
     ],
-    "content": "\n                      <p>A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface. &quot;An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>The Hacker News</em> in San Francisco, California, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on The Hacker News &rarr;\n                        </a>\n                      </div>\n                    "
+    "content": "\n                      <p>Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots. The vulnerability is a high-severity out-of-bounds read in the Windows HTTP.sys driver that could be exploited to leak the contents</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>The Hacker News</em> in San Francisco, California, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on The Hacker News &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
-    "id": "palo-alto-networks-warns-of-exploited-pan-os-saml-flaw-",
-    "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+    "id": "inside-pentera-apps-how-an-ai-agent-reasons-through-an-",
+    "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
     "category": "Cybersecurity",
-    "date": "December 10, 2026",
-    "isoDate": "2026-12-10",
+    "date": "December 11, 2026",
+    "isoDate": "2026-12-11",
     "readTime": "3 min read",
     "author": "The Hacker News Editorial",
     "source": "The Hacker News",
     "location": "San Francisco, California, USA",
-    "sourceUrl": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj48H28WYrEKBb0bxDdo8zArSZx7yHVix4G8d-r8dIOc-fYXVt37XAbpxfuuH3v9rvMV4rq3_Jeg9hrnWfHT_qpgNAN_h30pDSFLOwnlFeOEgOwMmcdb_bd5Jn2v9UO_BKtOlFC7WD3sNLSqxiTn4_FIrTx-up2zNumkcFt0w_apJtQS1SlorHifmHEBFIk/s1600/paloalto-net.jpg",
+    "sourceUrl": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgpo42tsZt0MMTFKzUF27Uy1hMHsEg2AcZO3FqiwnoOIrLsfiZp37W4eOOkCnZaru9ZHDAThfhIKUYEWrmXLffZUr6bTuzRDdAQp7clMElq65aYRcz3dz3pbvL-GnzPEZ2qrJKI-MQctbpYXRdgRmrQqQPBhd1v74mUu6iwScTm2AyEP8mmUayYStJHgo/s1600/pentera.jpg",
     "featured": false,
-    "summary": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw. \"An improper va...",
+    "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed a...",
     "tags": [
       "Cybersecurity",
       "The Hacker News",
       "Global Tech"
     ],
-    "content": "\n                      <p>Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw. &quot;An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS software allows an</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>The Hacker News</em> in San Francisco, California, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on The Hacker News &rarr;\n                        </a>\n                      </div>\n                    "
+    "content": "\n                      <p>Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, and the store confirmed it. The investigation was part of a 202-minute assessment by Pentera</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>The Hacker News</em> in San Francisco, California, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on The Hacker News &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
-    "id": "threatsday-nvidia-zero-click-rce-linux-backdoor-returns",
-    "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+    "id": "github-confirms-enterprise-customer-data-exposure-in-br",
+    "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
     "category": "Cybersecurity",
-    "date": "December 10, 2026",
-    "isoDate": "2026-12-10",
+    "date": "December 11, 2026",
+    "isoDate": "2026-12-11",
     "readTime": "3 min read",
     "author": "The Hacker News Editorial",
     "source": "The Hacker News",
     "location": "San Francisco, California, USA",
-    "sourceUrl": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGp3SpAEXgsgdjjfUaHLxKLfh2vE0Irquv4WGJ_xoBFoAVPryLJ9ZFZMxX0hptHkzN0SV8FW2KXPQ8EKLBooa7aGvee1yUX9e8o-j0JO58mmM445ibfuO9_cix2vmret4wF18mWFjvCUrzJ67qj2Z1aTXzhhn6pdipmyqJqkC0ofCeWLrjLtPfQO80xvnY/s1600/tday-dec.png",
+    "sourceUrl": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNHRRt27Z-yMlM0-hW4ADMrEfEL8kWTxRpqCcKrbo41rdmikNPBzCbc7lXodMo-HgfENbloFg8lMZDb7PwFu8_Kn-fXZerCOmLAT_DGenKfpnHrjyzetm9oUeSbwjt6WEoW6C-NIhVRkiW9zN9dAQZMHtqH0yt-kkeJ0Z7_WAjsLYpqjqsXnhMaoIVRqU/s1600/github-breach.jpg",
     "featured": false,
-    "summary": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people. There\u2019s also a strange gap between wha...",
+    "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Micros...",
     "tags": [
       "Cybersecurity",
       "The Hacker News",
       "Global Tech"
     ],
-    "content": "\n                      <p>How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week&#x27;s stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people. There\u2019s also a strange gap between what attackers are already doing with AI and what researchers are still trying to understand about it. Meanwhile, some</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>The Hacker News</em> in San Francisco, California, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on The Hacker News &rarr;\n                        </a>\n                      </div>\n                    "
+    "content": "\n                      <p>The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review. That information sat in the company&#x27;s</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>The Hacker News</em> in San Francisco, California, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on The Hacker News &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
-    "id": "exposed-ransomware-server-reveals-238-compromised-forti",
-    "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+    "id": "ryanair-data-breach-at-payment-provider-impacts-500-000",
+    "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
     "category": "Cybersecurity",
-    "date": "December 10, 2026",
-    "isoDate": "2026-12-10",
+    "date": "December 11, 2026",
+    "isoDate": "2026-12-11",
     "readTime": "3 min read",
     "author": "BleepingComputer Editorial",
     "source": "BleepingComputer",
     "location": "New York City, New York, USA",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
     "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1000&q=80",
     "featured": false,
-    "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks.",
+    "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers.",
     "tags": [
       "Cybersecurity",
       "BleepingComputer",
       "Global Tech"
     ],
-    "content": "\n                      <p>An exposed ransomware staging server has revealed a threat actor&#x27;s compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks.</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>BleepingComputer</em> in New York City, New York, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on BleepingComputer &rarr;\n                        </a>\n                      </div>\n                    "
+    "content": "\n                      <p>Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers.</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>BleepingComputer</em> in New York City, New York, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on BleepingComputer &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
-    "id": "new-palo-alto-networks-pan-os-flaw-actively-targeted-in",
-    "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+    "id": "logitech-harmony-cloud-outage-leaves-tv-remotes-unusabl",
+    "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
     "category": "Cybersecurity",
-    "date": "December 10, 2026",
-    "isoDate": "2026-12-10",
+    "date": "December 11, 2026",
+    "isoDate": "2026-12-11",
     "readTime": "3 min read",
     "author": "BleepingComputer Editorial",
     "source": "BleepingComputer",
     "location": "New York City, New York, USA",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
     "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1000&q=80",
     "featured": false,
-    "summary": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances.",
+    "summary": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices.",
     "tags": [
       "Cybersecurity",
       "BleepingComputer",
       "Global Tech"
     ],
-    "content": "\n                      <p>Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances.</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>BleepingComputer</em> in New York City, New York, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on BleepingComputer &rarr;\n                        </a>\n                      </div>\n                    "
+    "content": "\n                      <p>Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices.</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>BleepingComputer</em> in New York City, New York, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on BleepingComputer &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
-    "id": "new-turntag-ics-malware-changed-settings-in-attacks-on-",
-    "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
+    "id": "czech-government-shuts-down-it-systems-to-contain-cyber",
+    "title": "Czech government shuts down IT systems to contain cyberattack",
     "category": "Cybersecurity",
-    "date": "December 10, 2026",
-    "isoDate": "2026-12-10",
+    "date": "December 11, 2026",
+    "isoDate": "2026-12-11",
     "readTime": "3 min read",
     "author": "BleepingComputer Editorial",
     "source": "BleepingComputer",
     "location": "New York City, New York, USA",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
     "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1000&q=80",
     "featured": false,
-    "summary": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers.",
+    "summary": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\"",
     "tags": [
       "Cybersecurity",
       "BleepingComputer",
       "Global Tech"
     ],
-    "content": "\n                      <p>A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers.</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>BleepingComputer</em> in New York City, New York, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on BleepingComputer &rarr;\n                        </a>\n                      </div>\n                    "
+    "content": "\n                      <p>The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as &quot;very serious and powerful.&quot;</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>BleepingComputer</em> in New York City, New York, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on BleepingComputer &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
-    "id": "godot-4-8-continues-advancing-this-leading-open-source-",
-    "title": "Godot 4.8 Continues Advancing This Leading Open-Source Game Engine",
+    "id": "unpatched-critical-orjson-python-library-flaws-allow-co",
+    "title": "Unpatched critical orjson Python library flaws allow code execution",
+    "category": "Cybersecurity",
+    "date": "December 11, 2026",
+    "isoDate": "2026-12-11",
+    "readTime": "3 min read",
+    "author": "BleepingComputer Editorial",
+    "source": "BleepingComputer",
+    "location": "New York City, New York, USA",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+    "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1000&q=80",
+    "featured": false,
+    "summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code.",
+    "tags": [
+      "Cybersecurity",
+      "BleepingComputer",
+      "Global Tech"
+    ],
+    "content": "\n                      <p>Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code.</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>BleepingComputer</em> in New York City, New York, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on BleepingComputer &rarr;\n                        </a>\n                      </div>\n                    "
+  },
+  {
+    "id": "vulkan-1-4-371-released-with-three-new-nvidia-extension",
+    "title": "Vulkan 1.4.371 Released With Three New NVIDIA Extensions & New Mesa Doraji Driver ID",
     "category": "Linux & Open Source",
-    "date": "December 10, 2026",
-    "isoDate": "2026-12-10",
+    "date": "December 11, 2026",
+    "isoDate": "2026-12-11",
     "readTime": "3 min read",
     "author": "Phoronix Editorial",
     "source": "Phoronix",
     "location": "Chicago, Illinois, USA",
-    "sourceUrl": "https://www.phoronix.com/news/Godot-4.8-Released",
+    "sourceUrl": "https://www.phoronix.com/news/Vulkan-1.4.371",
     "imageUrl": "https://images.unsplash.com/photo-1629654297299-c8506221ca97?auto=format&fit=crop&w=1000&q=80",
     "featured": false,
-    "summary": "Godot 4.8 is out today and continues evolving this leading open-source, cross-platform game engine",
+    "summary": "Vulkan 1.4.371 released earlier today as this week's Vulkan API spec update for the week, bringing with it three new NVIDIA vendor extensions plus a new Mesa driver ID",
     "tags": [
       "Linux & Open Source",
       "Phoronix",
       "Global Tech"
     ],
-    "content": "\n                      <p>Godot 4.8 is out today and continues evolving this leading open-source, cross-platform game engine</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>Phoronix</em> in Chicago, Illinois, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.phoronix.com/news/Godot-4.8-Released\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on Phoronix &rarr;\n                        </a>\n                      </div>\n                    "
+    "content": "\n                      <p>Vulkan 1.4.371 released earlier today as this week&#x27;s Vulkan API spec update for the week, bringing with it three new NVIDIA vendor extensions plus a new Mesa driver ID</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>Phoronix</em> in Chicago, Illinois, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.phoronix.com/news/Vulkan-1.4.371\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on Phoronix &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
-    "id": "amd-begins-bringing-up-new-nve-neural-video-engine-unde",
-    "title": "AMD Begins Bringing Up New \"NVE\" Neural Video Engine Under Linux For RDNA5 GPUs",
+    "id": "wine-12-0-rc2-released-with-29-fixes-for-the-week",
+    "title": "Wine 12.0-rc2 Released With 29 Fixes For The Week",
     "category": "Linux & Open Source",
-    "date": "December 10, 2026",
-    "isoDate": "2026-12-10",
+    "date": "December 11, 2026",
+    "isoDate": "2026-12-11",
     "readTime": "3 min read",
     "author": "Phoronix Editorial",
     "source": "Phoronix",
     "location": "Chicago, Illinois, USA",
-    "sourceUrl": "https://www.phoronix.com/news/AMDGPU-Linux-Enabling-NVE",
+    "sourceUrl": "https://www.phoronix.com/news/Wine-12.0-rc2",
     "imageUrl": "https://images.unsplash.com/photo-1629654297299-c8506221ca97?auto=format&fit=crop&w=1000&q=80",
     "featured": false,
-    "summary": "Following all the recent GFX13 patches for the open-source Linux graphics driver stack for what's presumed to be the Radeon RDNA5 graphics processors, there are now patches for a new hardware block: NVE. This new NVE hardware block looks like it will be found with the upcoming RD...",
+    "summary": "Following last week's Wine 12.0-rc1 that kicked off the feature freeze and began the release dance toward Wine 12.0 stable in January, out today is Wine 12.0-rc2 as the newest weekly release candidate",
     "tags": [
       "Linux & Open Source",
       "Phoronix",
       "Global Tech"
     ],
-    "content": "\n                      <p>Following all the recent GFX13 patches for the open-source Linux graphics driver stack for what&#x27;s presumed to be the Radeon RDNA5 graphics processors, there are now patches for a new hardware block: NVE. This new NVE hardware block looks like it will be found with the upcoming RDNA5 GPUs</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>Phoronix</em> in Chicago, Illinois, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.phoronix.com/news/AMDGPU-Linux-Enabling-NVE\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on Phoronix &rarr;\n                        </a>\n                      </div>\n                    "
+    "content": "\n                      <p>Following last week&#x27;s Wine 12.0-rc1 that kicked off the feature freeze and began the release dance toward Wine 12.0 stable in January, out today is Wine 12.0-rc2 as the newest weekly release candidate</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>Phoronix</em> in Chicago, Illinois, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.phoronix.com/news/Wine-12.0-rc2\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on Phoronix &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
-    "id": "linux-7-5-to-introduce-initial-support-for-apple-m4-pro",
-    "title": "Linux 7.5 To Introduce Initial Support For Apple M4 Pro/Max, M5 MacBook Air/Pro",
+    "id": "intel-announces-open-source-texture-set-neural-compress",
+    "title": "Intel Announces Open-Source Texture Set Neural Compression \"TSNC\"",
     "category": "Linux & Open Source",
-    "date": "December 10, 2026",
-    "isoDate": "2026-12-10",
+    "date": "December 11, 2026",
+    "isoDate": "2026-12-11",
     "readTime": "3 min read",
     "author": "Phoronix Editorial",
     "source": "Phoronix",
     "location": "Chicago, Illinois, USA",
-    "sourceUrl": "https://www.phoronix.com/news/Linux-7.5-Apple-DT-M4-M5",
+    "sourceUrl": "https://www.phoronix.com/news/Intel-Texture-Set-Neural-TSNC",
     "imageUrl": "https://images.unsplash.com/photo-1629654297299-c8506221ca97?auto=format&fit=crop&w=1000&q=80",
     "featured": false,
-    "summary": "The Apple Device Tree (DT) updates were sent out today to the SoC tree for queuing ahead of the Linux 7.5 merge window opening up around the holidays. Notable this cycle is more Apple Silicon M4 and M5 enablement",
+    "summary": "As an early Christmas gift to developers, Intel this week announced the Texture Set Neural Compression (TSNC) as an open-source neural compression technology for real-time rendering. TSNC aims to reduce storage, streaming, VRAM, and GPU memory bandwidth cost of physically-based r...",
     "tags": [
       "Linux & Open Source",
       "Phoronix",
       "Global Tech"
     ],
-    "content": "\n                      <p>The Apple Device Tree (DT) updates were sent out today to the SoC tree for queuing ahead of the Linux 7.5 merge window opening up around the holidays. Notable this cycle is more Apple Silicon M4 and M5 enablement</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>Phoronix</em> in Chicago, Illinois, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.phoronix.com/news/Linux-7.5-Apple-DT-M4-M5\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on Phoronix &rarr;\n                        </a>\n                      </div>\n                    "
+    "content": "\n                      <p>As an early Christmas gift to developers, Intel this week announced the Texture Set Neural Compression (TSNC) as an open-source neural compression technology for real-time rendering. TSNC aims to reduce storage, streaming, VRAM, and GPU memory bandwidth cost of physically-based rendering materials. Intel is claiming up to 18x smaller memory footprint than the original uncompressed textures</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>Phoronix</em> in Chicago, Illinois, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.phoronix.com/news/Intel-Texture-Set-Neural-TSNC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on Phoronix &rarr;\n                        </a>\n                      </div>\n                    "
   }
 ];
 
