@@ -8,7 +8,7 @@
  * - Phoronix, Kernel.org (Linux & Systems Architecture)
  * - Ars Technica, The Register (Enterprise Cloud & Networking)
  * 
- * Last Editorial Sync: December 15, 2026 09:38:03 UTC
+ * Last Editorial Sync: December 16, 2026 05:38:55 UTC
  */
 
 const NEWS_DATA = [
@@ -16,8 +16,8 @@ const NEWS_DATA = [
     "id": "slcert-national-cybersecurity-advisory-critical-infrastructure",
     "title": "Sri Lanka CERT Issues National Advisory on Critical Windows & Linux Endpoint Security",
     "category": "Cybersecurity",
-    "date": "December 15, 2026",
-    "isoDate": "2026-12-15",
+    "date": "December 16, 2026",
+    "isoDate": "2026-12-16",
     "readTime": "3 min read",
     "author": "National Incident Coordination",
     "source": "Sri Lanka CERT | CC",
@@ -38,8 +38,8 @@ const NEWS_DATA = [
     "id": "colombo-tech-city-subsea-cable-digital-infrastructure-expansion",
     "title": "Sri Lanka Expands South Asian Cloud Gateway with Direct High-Capacity Subsea Cable Hub",
     "category": "Cloud & Enterprise IT",
-    "date": "December 14, 2026",
-    "isoDate": "2026-12-14",
+    "date": "December 15, 2026",
+    "isoDate": "2026-12-15",
     "readTime": "4 min read",
     "author": "Telecommunications Regulatory Authority",
     "source": "Colombo Tech Authority",
@@ -60,8 +60,8 @@ const NEWS_DATA = [
     "id": "cbsl-fintech-zero-trust-endpoint-directive-2026",
     "title": "Central Bank of Sri Lanka Mandates Strict Host-Level Firewall & Telemetry Auditing",
     "category": "Cybersecurity",
-    "date": "December 14, 2026",
-    "isoDate": "2026-12-14",
+    "date": "December 15, 2026",
+    "isoDate": "2026-12-15",
     "readTime": "3 min read",
     "author": "Payments & Settlements Dept",
     "source": "CBSL FinTech Oversight",
@@ -82,8 +82,8 @@ const NEWS_DATA = [
     "id": "sri-lanka-national-digital-identity-data-privacy-safeguards",
     "title": "Sri Lanka Enacts Enhanced Data Protection Compliance for Digital Public Infrastructure",
     "category": "Cybersecurity",
-    "date": "December 13, 2026",
-    "isoDate": "2026-12-13",
+    "date": "December 14, 2026",
+    "isoDate": "2026-12-14",
     "readTime": "3 min read",
     "author": "Data Protection Authority",
     "source": "DPA Sri Lanka",
@@ -101,92 +101,92 @@ const NEWS_DATA = [
     "content": "\n          <p>The Data Protection Authority of Sri Lanka has published its comprehensive operational guidelines for enterprise data processors under the provisions of the Personal Data Protection Act (PDPA).</p>\n          \n          <h2>Workstation Privacy &amp; Offline Storage</h2>\n          <p>Organizations managing customer archives are strongly encouraged to deploy local offline backup solutions, eliminating unnecessary cloud exposure and safeguarding confidential user records through client-side encryption.</p>\n        "
   },
   {
-    "id": "microsoft-365-flaw-let-attackers-spoof-over-100-brands-",
-    "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+    "id": "bex-supply-chain-attack-dumps-production-secrets-into-p",
+    "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
     "category": "Cybersecurity",
-    "date": "December 14, 2026",
-    "isoDate": "2026-12-14",
+    "date": "December 15, 2026",
+    "isoDate": "2026-12-15",
     "readTime": "3 min read",
     "author": "The Hacker News Editorial",
     "source": "The Hacker News",
     "location": "San Francisco, California, USA",
-    "sourceUrl": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPHNN-yaPi2Su1tbICIkeq-ommC1Gx_Uz1PVNmZYOGfx9Nrj4T1_rsxZM-klq1WFgSifWSkhSWvwGQnq3GOBGLW1bO-_yVQDothWn8QtiTdeCjqLgFEXpxBryv6jnizQ6KpWSwJNq8joN4ycnfDDTCSfPKdd5AdDaV6Dd3HyENN30xX_1xWnnz-gThMu04/s1600/gmail-spoof.jpg",
+    "sourceUrl": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjbHvEFIj2ZdbM1hjNCqqefREg3Gp6CbdobbbFPmFBq1ba3uS2wagC5DZGwgO5AdYJqX2T93A-O72mXr0tR8GlhJgbXcUjHUIFghio_2FNnWCyAFiaNQbWvb-Z9XNY0YaLEYv_ctGExQjncFvJ0sMOLQ6rq5hkFD13zHFxoZ3-n91FB98y35tpeaC3Asu8V/s1600/bex.jpg",
     "featured": false,
-    "summary": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in O...",
+    "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant credential-harvesting hooks in four continuous integration (...",
     "tags": [
       "Cybersecurity",
       "The Hacker News",
       "Global Tech"
     ],
-    "content": "\n                      <p>Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users&#x27; inboxes. The campaign, which started in October 2026, has been codenamed SoftSeal by Guardio. The activity is estimated to have sent tens of millions of</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>The Hacker News</em> in San Francisco, California, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on The Hacker News &rarr;\n                        </a>\n                      </div>\n                    "
+    "content": "\n                      <p>Cybersecurity researchers have identified a software supply chain attack targeting the &quot;bex-co/bex&quot; repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository &quot;plant credential-harvesting hooks in four continuous integration (CI) scripts and patch the repository&#x27;s own log redactor to let the stolen data through \u2014 converting its public GitHub</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>The Hacker News</em> in San Francisco, California, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on The Hacker News &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
-    "id": "police-seize-over-300-servers-and-domains-3-million-in-",
-    "title": "Police Seize Over 300 Servers and Domains, \u20ac3 Million in Akira Ransomware Takedown",
+    "id": "flawed-signatures-let-researchers-recover-678-bitcoin-t",
+    "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
     "category": "Cybersecurity",
-    "date": "December 14, 2026",
-    "isoDate": "2026-12-14",
+    "date": "December 15, 2026",
+    "isoDate": "2026-12-15",
     "readTime": "3 min read",
     "author": "The Hacker News Editorial",
     "source": "The Hacker News",
     "location": "San Francisco, California, USA",
-    "sourceUrl": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiy_UtJkTQoPHdqy_QF2QOaxd3BLlDIL1kEphyphenhyphenBVQUbbV_4STdFN_ThIwL47nQtkWGdYcP3mk7XIMizIJQcfiRsPu_7TUFeiY2DhSVHBNBuJZGro5zh3cbsCD7mUoISUCaJ25K2DZUQLMOUyhvtcop6XxVhg1k-Q1Z6YaHrQPrWOpQ7iV7oocgMEMBQL6Uq/s1600/akira-ransomware.jpg",
+    "sourceUrl": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh2twyvoA5J5un4Ux9nHdaa2Bgok-JKxSBV-X19OY1_6Z4rxQVCtUH_lJarI6_j2DOW4o89zORemDpGy_8eT93lVuZjSqWy8bLSJqeSJz-s3ikhgjWbMJMS7qbPj_jmTkWi3pjkA8EVakhpDjrUIy5DebSXm_c3zHtjOQOLDl7HLARwO7_IXfvwKCmNlI0/s1600/bitcoin-taproot.jpg",
     "featured": false,
-    "summary": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on D...",
+    "summary": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week. Those keys held about 102.83 BTC in August, and each key alone is sufficient to move an...",
     "tags": [
       "Cybersecurity",
       "The Hacker News",
       "Global Tech"
     ],
-    "content": "\n                      <p>An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on December 9, 2026, also led to the arrest of a 25-year-old Ukrainian citizen in Romania in connection with operating a</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>The Hacker News</em> in San Francisco, California, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on The Hacker News &rarr;\n                        </a>\n                      </div>\n                    "
+    "content": "\n                      <p>Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week. Those keys held about 102.83 BTC in August, and each key alone is sufficient to move any Bitcoin it holds. The researchers never used the keys, and they are not publishing them or the addresses they</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>The Hacker News</em> in San Francisco, California, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on The Hacker News &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
-    "id": "recap-microsoft-iis-0-day-iphone-spyware-crypto-wallet-",
-    "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+    "id": "apple-ios-27-3-brings-back-icloud-private-relay-bug-exp",
+    "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
     "category": "Cybersecurity",
-    "date": "December 14, 2026",
-    "isoDate": "2026-12-14",
+    "date": "December 15, 2026",
+    "isoDate": "2026-12-15",
     "readTime": "3 min read",
     "author": "The Hacker News Editorial",
     "source": "The Hacker News",
     "location": "San Francisco, California, USA",
-    "sourceUrl": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkvNFKEm3jNommpAtd-LGHp60A-ZRAYYlgOHphF7h_L3PHaItWwN0x8XvybQWGewOVW0fi6qZtGkOgtOuzqsLspk8jspZfjBxfskNPJUET4dG95Y4SqAJ7IdFpRoJ4RpWvROWqNk90XfdYAt7fIAroU6sRwALdOQy3PXcCmiNsyPO_MdSQ0oSId0KkFOhr/s1600/recap-monday.jpg",
+    "sourceUrl": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiN4tkekO8jaS3jwHrsY-hNnexOc4ue0Ow8k5Na_smjVcf4yDMwdirS_EDFfX-MxwKIQDB_MmFWM7_dK-RuA4djeLOe7KWHkI2I-f8fDz70cLxwdPM0soO4t1f_RXJYdAJtzaifq186n9wJFlfGimey1BRttpNWlVAu1tcXRgzpG5Xmx8jAJdtMgaMMZiCT/s1600/apple-ips.jpg",
     "featured": false,
-    "summary": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin\u2019s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user\u2019s computer. Some har...",
+    "summary": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive...",
     "tags": [
       "Cybersecurity",
       "The Hacker News",
       "Global Tech"
     ],
-    "content": "\n                      <p>A lot of security advice boils down to checking who sent you something. This week, that wouldn&#x27;t have helped much. Attackers used a plugin\u2019s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user\u2019s computer. Some hardware wallets had been tampered with before buyers even opened the box. And attackers used a company\u2019s own bots to</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>The Hacker News</em> in San Francisco, California, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on The Hacker News &rarr;\n                        </a>\n                      </div>\n                    "
+    "content": "\n                      <p>Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive Dark Mode and a new Global Privacy Control option that allows the browser to ask websites users visit not to sell or</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>The Hacker News</em> in San Francisco, California, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on The Hacker News &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
-    "id": "researchers-identify-kryptos-logic-as-supplier-of-zero-",
-    "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+    "id": "2026-cyber-threat-trends-no-soc-can-afford-to-ignore-in",
+    "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
     "category": "Cybersecurity",
-    "date": "December 14, 2026",
-    "isoDate": "2026-12-14",
+    "date": "December 15, 2026",
+    "isoDate": "2026-12-15",
     "readTime": "3 min read",
     "author": "The Hacker News Editorial",
     "source": "The Hacker News",
     "location": "San Francisco, California, USA",
-    "sourceUrl": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgS7yDrgXqeIu1V0SougaXbCEu7-4F2Qo0QGXsQNiUETWg-uBrfQoaGGdhHYBi6UMwTmryk6w-IyUIm3G31LWMSJrE-oWSFF4uzNAecFL_6ismQlrMNLm3qmJkgJET_8xzVJyKg68xhLySfhApCKcWGJvdJd4XqY6-aC1KawAri1JJhGfW5as3_KKZOqI8/s1600/iphone-hacking.jpg",
+    "sourceUrl": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDFqNC9Kdl3QdJ3v8gLFVxv9OKWRMFMqyrHuogsQ2r5QfsyalSu3QncWBPVoJDC9KZ4pFJ10KtSl99sfHkMHRIKVt0BjGbWMijAB69yox0RKzGiBEf6QQOcOQoIBEFk1fXdjOiT1EckBXuP9P7YU8qLk4yG1ovAR1uv7lLS1ycI4svNTjUKy1zo0Slhus/s1600/anyrun-cover.jpg",
     "featured": false,
-    "summary": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today. The company confir...",
+    "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN\u2019s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert. Did someon...",
     "tags": [
       "Cybersecurity",
       "The Hacker News",
       "Global Tech"
     ],
-    "content": "\n                      <p>Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa&#x27;s Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International&#x27;s Security Lab and the investigative newsroom Lighthouse Reports reported today. The company confirms it worked with Intellexa and says it stopped after learning of U.S. Treasury sanctions on Intellexa, the first of</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>The Hacker News</em> in San Francisco, California, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on The Hacker News &rarr;\n                        </a>\n                      </div>\n                    "
+    "content": "\n                      <p>By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN\u2019s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert. Did someone grant an attacker access to a corporate account? Did the loader launch another payload? ANY.RUN\u2019s 2026 Threat</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>The Hacker News</em> in San Francisco, California, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on The Hacker News &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
-    "id": "hackers-automate-nemesiis-exploitation-with-self-spread",
-    "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+    "id": "hackers-breach-redsys-payment-gateway-500-000-credit-ca",
+    "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
     "category": "Cybersecurity",
     "date": "December 15, 2026",
     "isoDate": "2026-12-15",
@@ -194,20 +194,20 @@ const NEWS_DATA = [
     "author": "BleepingComputer Editorial",
     "source": "BleepingComputer",
     "location": "New York City, New York, USA",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
     "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1000&q=80",
     "featured": false,
-    "summary": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748.",
+    "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards.",
     "tags": [
       "Cybersecurity",
       "BleepingComputer",
       "Global Tech"
     ],
-    "content": "\n                      <p>New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748.</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>BleepingComputer</em> in New York City, New York, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on BleepingComputer &rarr;\n                        </a>\n                      </div>\n                    "
+    "content": "\n                      <p>Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards.</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>BleepingComputer</em> in New York City, New York, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on BleepingComputer &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
-    "id": "microsoft-pushes-emergency-hotpatch-for-windows-startup",
-    "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+    "id": "ai-powered-attack-hijacked-deutz-serdia-updates-to-push",
+    "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
     "category": "Cybersecurity",
     "date": "December 15, 2026",
     "isoDate": "2026-12-15",
@@ -215,20 +215,20 @@ const NEWS_DATA = [
     "author": "BleepingComputer Editorial",
     "source": "BleepingComputer",
     "location": "New York City, New York, USA",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
     "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1000&q=80",
     "featured": false,
-    "summary": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed.",
+    "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware.",
     "tags": [
       "Cybersecurity",
       "BleepingComputer",
       "Global Tech"
     ],
-    "content": "\n                      <p>Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed.</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>BleepingComputer</em> in New York City, New York, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on BleepingComputer &rarr;\n                        </a>\n                      </div>\n                    "
+    "content": "\n                      <p>Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware.</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>BleepingComputer</em> in New York City, New York, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on BleepingComputer &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
-    "id": "barnes-noble-discloses-data-breach-exposing-customer-in",
-    "title": "Barnes & Noble discloses data breach exposing customer info",
+    "id": "phishing-kit-hijacks-2-800-microsoft-365-accounts-in-au",
+    "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
     "category": "Cybersecurity",
     "date": "December 15, 2026",
     "isoDate": "2026-12-15",
@@ -236,100 +236,100 @@ const NEWS_DATA = [
     "author": "BleepingComputer Editorial",
     "source": "BleepingComputer",
     "location": "New York City, New York, USA",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
     "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1000&q=80",
     "featured": false,
-    "summary": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers.",
+    "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds.",
     "tags": [
       "Cybersecurity",
       "BleepingComputer",
       "Global Tech"
     ],
-    "content": "\n                      <p>US retail bookstore chain giant Barnes &amp; Noble has warned customers that their data was exposed after hackers breached one of its service providers.</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>BleepingComputer</em> in New York City, New York, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on BleepingComputer &rarr;\n                        </a>\n                      </div>\n                    "
+    "content": "\n                      <p>A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds.</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>BleepingComputer</em> in New York City, New York, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on BleepingComputer &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
-    "id": "hackers-poison-popup-maker-plugin-feed-to-backdoor-word",
-    "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+    "id": "trend-micro-discloses-data-breach-after-nemesiis-attack",
+    "title": "Trend Micro discloses data breach after NemesIIS attacks",
     "category": "Cybersecurity",
-    "date": "December 14, 2026",
-    "isoDate": "2026-12-14",
+    "date": "December 15, 2026",
+    "isoDate": "2026-12-15",
     "readTime": "3 min read",
     "author": "BleepingComputer Editorial",
     "source": "BleepingComputer",
     "location": "New York City, New York, USA",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
     "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1000&q=80",
     "featured": false,
-    "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript.",
+    "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials.",
     "tags": [
       "Cybersecurity",
       "BleepingComputer",
       "Global Tech"
     ],
-    "content": "\n                      <p>Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript.</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>BleepingComputer</em> in New York City, New York, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on BleepingComputer &rarr;\n                        </a>\n                      </div>\n                    "
+    "content": "\n                      <p>Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials.</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>BleepingComputer</em> in New York City, New York, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on BleepingComputer &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
-    "id": "the-apparent-end-of-the-road-for-oracle-virtualbox",
-    "title": "The Apparent End Of The Road For Oracle VirtualBox",
+    "id": "fedora-46-looks-to-default-to-drm-log-in-place-of-fbdev",
+    "title": "Fedora 46 Looks To Default To DRM_Log In Place Of FBDEV Emulation For Boot Messages",
     "category": "Linux & Open Source",
-    "date": "December 14, 2026",
-    "isoDate": "2026-12-14",
+    "date": "December 15, 2026",
+    "isoDate": "2026-12-15",
     "readTime": "3 min read",
     "author": "Phoronix Editorial",
     "source": "Phoronix",
     "location": "Chicago, Illinois, USA",
-    "sourceUrl": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End",
+    "sourceUrl": "https://www.phoronix.com/news/Fedora-46-DRM-Log",
     "imageUrl": "https://images.unsplash.com/photo-1629654297299-c8506221ca97?auto=format&fit=crop&w=1000&q=80",
     "featured": false,
-    "summary": "It looks like it's the end of the road for the Oracle VirtualBox virtualization software... Another open-source software project from their Sun Microsystems project facing a sad demise",
+    "summary": "Following Fedora 45 switching to KMSCON as a replacement to the frame-buffer console (FBCON) for the normal virtual terminal (VT), Fedora 46 is looking to make use of the DRM Log code in place of having to enable FBDEV emulation",
     "tags": [
       "Linux & Open Source",
       "Phoronix",
       "Global Tech"
     ],
-    "content": "\n                      <p>It looks like it&#x27;s the end of the road for the Oracle VirtualBox virtualization software... Another open-source software project from their Sun Microsystems project facing a sad demise</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>Phoronix</em> in Chicago, Illinois, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on Phoronix &rarr;\n                        </a>\n                      </div>\n                    "
+    "content": "\n                      <p>Following Fedora 45 switching to KMSCON as a replacement to the frame-buffer console (FBCON) for the normal virtual terminal (VT), Fedora 46 is looking to make use of the DRM Log code in place of having to enable FBDEV emulation</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>Phoronix</em> in Chicago, Illinois, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.phoronix.com/news/Fedora-46-DRM-Log\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on Phoronix &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
-    "id": "freebsd-15-2-released-with-post-quantum-cryptography-su",
-    "title": "FreeBSD 15.2 Released With Post-Quantum Cryptography Support, Driver Improvements",
+    "id": "freebsd-receiving-450k-usd-for-work-on-ai-assisted-vuln",
+    "title": "FreeBSD Receiving $450k+ USD For Work On AI-Assisted Vulnerability Discovery",
     "category": "Linux & Open Source",
-    "date": "December 14, 2026",
-    "isoDate": "2026-12-14",
+    "date": "December 15, 2026",
+    "isoDate": "2026-12-15",
     "readTime": "3 min read",
     "author": "Phoronix Editorial",
     "source": "Phoronix",
     "location": "Chicago, Illinois, USA",
-    "sourceUrl": "https://www.phoronix.com/news/FreeBSD-15.2-RELEASE",
+    "sourceUrl": "https://www.phoronix.com/news/FreeBSD-450k-AI-Bug-Hunting",
     "imageUrl": "https://images.unsplash.com/photo-1629654297299-c8506221ca97?auto=format&fit=crop&w=1000&q=80",
     "featured": false,
-    "summary": "FreeBSD 15.2 is now available as the latest stable release of this popular BSD distribution. FreeBSD 15.2 brings many nice improvements and device driver enhancements to the stable channel while FreeBSD 16.0 won't be debuting until next December",
+    "summary": "The FreeBSD Foundation announced today (well, last week originally but a mistake led them to retract the announcement and re-announce today; in case you are experiencing deja vu) they are receiving more than $450k USD in additional funding to expand its use of AI to discover and ...",
     "tags": [
       "Linux & Open Source",
       "Phoronix",
       "Global Tech"
     ],
-    "content": "\n                      <p>FreeBSD 15.2 is now available as the latest stable release of this popular BSD distribution. FreeBSD 15.2 brings many nice improvements and device driver enhancements to the stable channel while FreeBSD 16.0 won&#x27;t be debuting until next December</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>Phoronix</em> in Chicago, Illinois, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.phoronix.com/news/FreeBSD-15.2-RELEASE\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on Phoronix &rarr;\n                        </a>\n                      </div>\n                    "
+    "content": "\n                      <p>The FreeBSD Foundation announced today (well, last week originally but a mistake led them to retract the announcement and re-announce today; in case you are experiencing deja vu) they are receiving more than $450k USD in additional funding to expand its use of AI to discover and prevent security vulnerabilities in FreeBSD</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>Phoronix</em> in Chicago, Illinois, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.phoronix.com/news/FreeBSD-450k-AI-Bug-Hunting\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on Phoronix &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
-    "id": "snapdragon-x2-elite-extreme-linux-performance-shines-wi",
-    "title": "Snapdragon X2 Elite Extreme Linux Performance Shines With The ASUS Zenbook A16",
+    "id": "chipstar-1-4-brings-experimental-vulkan-back-end-for-ru",
+    "title": "chipStar 1.4 Brings Experimental Vulkan Back-End For Running AMD HIP Programs",
     "category": "Linux & Open Source",
-    "date": "December 14, 2026",
-    "isoDate": "2026-12-14",
+    "date": "December 15, 2026",
+    "isoDate": "2026-12-15",
     "readTime": "3 min read",
     "author": "Phoronix Editorial",
     "source": "Phoronix",
     "location": "Chicago, Illinois, USA",
-    "sourceUrl": "https://www.phoronix.com/review/zenbook-a16-snapdragon-x2-elite",
+    "sourceUrl": "https://www.phoronix.com/news/chipStar-1.4",
     "imageUrl": "https://images.unsplash.com/photo-1629654297299-c8506221ca97?auto=format&fit=crop&w=1000&q=80",
     "featured": false,
-    "summary": "Back in October I posted some initial Snapdragon X2 Elite Linux benchmarks with a Phoronix reader having kindly provided remote access for testing. Fortunately, since then Qualcomm sent over a review sample of the ASUS Zenbook A16 for Linux testing and I have been putting it thro...",
+    "summary": "The open-source chipStar project, which has been focused on allowing AMD HIP and NVIDIA CUDA programs to run on SPIR-V and in turn OpenCL and Level Zero APIs, now has an experimental Vulkan back-end alternative. AMD HIP programs are now running with this experimental Vulkan code-...",
     "tags": [
       "Linux & Open Source",
       "Phoronix",
       "Global Tech"
     ],
-    "content": "\n                      <p>Back in October I posted some initial Snapdragon X2 Elite Linux benchmarks with a Phoronix reader having kindly provided remote access for testing. Fortunately, since then Qualcomm sent over a review sample of the ASUS Zenbook A16 for Linux testing and I have been putting it through its paces initially under the Ubuntu 26.10 X1/X2 Concept ISO and further evaluating its performance compared to the AMD Ryzen AI and Intel Core Ultra competition.</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>Phoronix</em> in Chicago, Illinois, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.phoronix.com/review/zenbook-a16-snapdragon-x2-elite\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on Phoronix &rarr;\n                        </a>\n                      </div>\n                    "
+    "content": "\n                      <p>The open-source chipStar project, which has been focused on allowing AMD HIP and NVIDIA CUDA programs to run on SPIR-V and in turn OpenCL and Level Zero APIs, now has an experimental Vulkan back-end alternative. AMD HIP programs are now running with this experimental Vulkan code-path. From there you can even go layering crazy and get HIP programs running on macOS by chipStar atop Vulkan, interfacing with the Mesa KosmicKrisp driver, and from there interfacing with the Apple Metal drivers</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>Phoronix</em> in Chicago, Illinois, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.phoronix.com/news/chipStar-1.4\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on Phoronix &rarr;\n                        </a>\n                      </div>\n                    "
   }
 ];
 
