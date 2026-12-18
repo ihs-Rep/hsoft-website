@@ -8,7 +8,7 @@
  * - Phoronix, Kernel.org (Linux & Systems Architecture)
  * - Ars Technica, The Register (Enterprise Cloud & Networking)
  * 
- * Last Editorial Sync: December 17, 2026 17:43:52 UTC
+ * Last Editorial Sync: December 18, 2026 04:18:42 UTC
  */
 
 const NEWS_DATA = [
@@ -16,8 +16,8 @@ const NEWS_DATA = [
     "id": "slcert-national-cybersecurity-advisory-critical-infrastructure",
     "title": "Sri Lanka CERT Issues National Advisory on Critical Windows & Linux Endpoint Security",
     "category": "Cybersecurity",
-    "date": "December 17, 2026",
-    "isoDate": "2026-12-17",
+    "date": "December 18, 2026",
+    "isoDate": "2026-12-18",
     "readTime": "3 min read",
     "author": "National Incident Coordination",
     "source": "Sri Lanka CERT | CC",
@@ -38,8 +38,8 @@ const NEWS_DATA = [
     "id": "colombo-tech-city-subsea-cable-digital-infrastructure-expansion",
     "title": "Sri Lanka Expands South Asian Cloud Gateway with Direct High-Capacity Subsea Cable Hub",
     "category": "Cloud & Enterprise IT",
-    "date": "December 16, 2026",
-    "isoDate": "2026-12-16",
+    "date": "December 17, 2026",
+    "isoDate": "2026-12-17",
     "readTime": "4 min read",
     "author": "Telecommunications Regulatory Authority",
     "source": "Colombo Tech Authority",
@@ -60,8 +60,8 @@ const NEWS_DATA = [
     "id": "cbsl-fintech-zero-trust-endpoint-directive-2026",
     "title": "Central Bank of Sri Lanka Mandates Strict Host-Level Firewall & Telemetry Auditing",
     "category": "Cybersecurity",
-    "date": "December 16, 2026",
-    "isoDate": "2026-12-16",
+    "date": "December 17, 2026",
+    "isoDate": "2026-12-17",
     "readTime": "3 min read",
     "author": "Payments & Settlements Dept",
     "source": "CBSL FinTech Oversight",
@@ -82,8 +82,8 @@ const NEWS_DATA = [
     "id": "sri-lanka-national-digital-identity-data-privacy-safeguards",
     "title": "Sri Lanka Enacts Enhanced Data Protection Compliance for Digital Public Infrastructure",
     "category": "Cybersecurity",
-    "date": "December 15, 2026",
-    "isoDate": "2026-12-15",
+    "date": "December 16, 2026",
+    "isoDate": "2026-12-16",
     "readTime": "3 min read",
     "author": "Data Protection Authority",
     "source": "DPA Sri Lanka",
@@ -99,6 +99,48 @@ const NEWS_DATA = [
       "Data Security"
     ],
     "content": "\n          <p>The Data Protection Authority of Sri Lanka has published its comprehensive operational guidelines for enterprise data processors under the provisions of the Personal Data Protection Act (PDPA).</p>\n          \n          <h2>Workstation Privacy &amp; Offline Storage</h2>\n          <p>Organizations managing customer archives are strongly encouraged to deploy local offline backup solutions, eliminating unnecessary cloud exposure and safeguarding confidential user records through client-side encryption.</p>\n        "
+  },
+  {
+    "id": "critical-node-js-26-json-parse-flaw-could-allow-unauthe",
+    "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+    "category": "Cybersecurity",
+    "date": "December 18, 2026",
+    "isoDate": "2026-12-18",
+    "readTime": "3 min read",
+    "author": "The Hacker News Editorial",
+    "source": "The Hacker News",
+    "location": "San Francisco, California, USA",
+    "sourceUrl": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi25QxuaHQLVzWkPDwq2QjzHclp3M81zXrTNo72C3OTjoXe5CcTK9O5T8SboVKnrdkhLfhO-lIKaHAi-NIwAR0BmfEHP73ABs5n9HD94_3IkTrZav5N_4n1qdX22k43Ayr6oEbQ-27Dg5N7ldAfP_m9SFYEgIeO1f9quceom3QKwd_7V68MkW_IlMtyM-s/s1600/nodejs-rce.jpg",
+    "featured": false,
+    "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The...",
+    "tags": [
+      "Cybersecurity",
+      "The Hacker News",
+      "Global Tech"
+    ],
+    "content": "\n                      <p>A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project&#x27;s security team, went further and ran code on the server. The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>The Hacker News</em> in San Francisco, California, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on The Hacker News &rarr;\n                        </a>\n                      </div>\n                    "
+  },
+  {
+    "id": "threatsday-18-second-account-hijack-ai-powered-bank-hac",
+    "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+    "category": "Cybersecurity",
+    "date": "December 18, 2026",
+    "isoDate": "2026-12-18",
+    "readTime": "3 min read",
+    "author": "The Hacker News Editorial",
+    "source": "The Hacker News",
+    "location": "San Francisco, California, USA",
+    "sourceUrl": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7Z6SCqJVoA-f_DEmWLBSgke6Yy0TZB1LtUZKK6sbZCZwkqbt64WWYWZtmt6T3aO6GQ50lATBv_VvNoQv65F0atZ-bea439drBQOPC8kQXst-19TE213F5QtDvffI6U3ZcfL-5mas0wAGoRtzHnYXPN3dEAaFhypIr-aeVsGL_SoUwF34oSy7_5kvOv-HO/s1600/recap-2026.jpg",
+    "featured": false,
+    "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What...",
+    "tags": [
+      "Cybersecurity",
+      "The Hacker News",
+      "Global Tech"
+    ],
+    "content": "\n                      <p>How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What&#x27;s interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>The Hacker News</em> in San Francisco, California, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on The Hacker News &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
     "id": "php-patches-5-critical-flaws-including-decades-old-comm",
@@ -143,46 +185,46 @@ const NEWS_DATA = [
     "content": "\n                      <p>Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction. At the heart of the attack lie AI agent skills,</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>The Hacker News</em> in San Francisco, California, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on The Hacker News &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
-    "id": "ai-generated-attack-on-bitcoin-and-ethereum-cryptograph",
-    "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+    "id": "booking-com-warns-of-third-party-breach-exposing-id-ver",
+    "title": "Booking.com warns of third-party breach exposing ID verification data",
     "category": "Cybersecurity",
     "date": "December 17, 2026",
     "isoDate": "2026-12-17",
     "readTime": "3 min read",
-    "author": "The Hacker News Editorial",
-    "source": "The Hacker News",
-    "location": "San Francisco, California, USA",
-    "sourceUrl": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRrxBEA9hTvYxOucT0dWqiUmJnPm3a-q_xhekcBU6BsK0AKmOcvFpbGHKS3b0obregRpSI6H3hvC3o40223PYbOr2vWhHG1DqSfiMoCJh-o8QS829PWYuR924PAtlkvqeC4ulfsQlXqZ30mkZVZ7D7x1t1Aox3InVVN7IpE48DqGNXgrwUzX51qZS2hjA/s1600/crypto.jpg",
+    "author": "BleepingComputer Editorial",
+    "source": "BleepingComputer",
+    "location": "New York City, New York, USA",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+    "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1000&q=80",
     "featured": false,
-    "summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also can...",
+    "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data.",
     "tags": [
       "Cybersecurity",
-      "The Hacker News",
+      "BleepingComputer",
       "Global Tech"
     ],
-    "content": "\n                      <p>A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also cannot crack a real key faster than existing attacks, which are themselves far out of reach. Ethereum&#x27;s developers are</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>The Hacker News</em> in San Francisco, California, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on The Hacker News &rarr;\n                        </a>\n                      </div>\n                    "
+    "content": "\n                      <p>Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data.</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>BleepingComputer</em> in New York City, New York, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on BleepingComputer &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
-    "id": "candiru-linked-wechat-exploit-enabled-zero-click-code-e",
-    "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+    "id": "redis-suffers-security-breach-exposing-customer-databas",
+    "title": "Redis suffers security breach exposing customer database backups",
     "category": "Cybersecurity",
     "date": "December 17, 2026",
     "isoDate": "2026-12-17",
     "readTime": "3 min read",
-    "author": "The Hacker News Editorial",
-    "source": "The Hacker News",
-    "location": "San Francisco, California, USA",
-    "sourceUrl": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNMW-beVII0kTPHxj2akIKs61ym1efpm7LdG3nnn-2EXtRdM76IAvuwpzR0LQQU1k4dsPzLdZJ_nv4Vu-I6VeEbBibl5ZjFYzdzjYLY90Y8BryPPZJP3erA5NMLKR04VC4ePcPBfFqMtuPno5sY5ld4kh8GRzKFhvgeszob-odDUTf7AMx58xbXjluTVU/s1600/wechat-exploit.png",
+    "author": "BleepingComputer Editorial",
+    "source": "BleepingComputer",
+    "location": "New York City, New York, USA",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+    "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1000&q=80",
     "featured": false,
-    "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spy...",
+    "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure.",
     "tags": [
       "Cybersecurity",
-      "The Hacker News",
+      "BleepingComputer",
       "Global Tech"
     ],
-    "content": "\n                      <p>A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto&#x27;s Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent fixed the underlying flaws in October. Candiru is an Israeli company that sells</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>The Hacker News</em> in San Francisco, California, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on The Hacker News &rarr;\n                        </a>\n                      </div>\n                    "
+    "content": "\n                      <p>Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure.</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>BleepingComputer</em> in New York City, New York, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on BleepingComputer &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
     "id": "germany-sends-android-device-alerts-to-keenadu-malware-",
@@ -227,50 +269,8 @@ const NEWS_DATA = [
     "content": "\n                      <p>The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers.</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>BleepingComputer</em> in New York City, New York, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on BleepingComputer &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
-    "id": "ftc-seeks-1-billion-google-settlement-over-children-s-g",
-    "title": "FTC seeks $1 billion Google settlement over children\u2019s Gemini privacy",
-    "category": "Cybersecurity",
-    "date": "December 17, 2026",
-    "isoDate": "2026-12-17",
-    "readTime": "3 min read",
-    "author": "BleepingComputer Editorial",
-    "source": "BleepingComputer",
-    "location": "New York City, New York, USA",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
-    "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1000&q=80",
-    "featured": false,
-    "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act.",
-    "tags": [
-      "Cybersecurity",
-      "BleepingComputer",
-      "Global Tech"
-    ],
-    "content": "\n                      <p>The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children&#x27;s Online Privacy Protection Rule (COPPA) and the FTC Act.</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>BleepingComputer</em> in New York City, New York, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on BleepingComputer &rarr;\n                        </a>\n                      </div>\n                    "
-  },
-  {
-    "id": "nemesiis-exploitation-from-reconnaissance-to-ransomware",
-    "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-    "category": "Cybersecurity",
-    "date": "December 17, 2026",
-    "isoDate": "2026-12-17",
-    "readTime": "3 min read",
-    "author": "BleepingComputer Editorial",
-    "source": "BleepingComputer",
-    "location": "New York City, New York, USA",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-    "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1000&q=80",
-    "featured": false,
-    "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitatio...",
-    "tags": [
-      "Cybersecurity",
-      "BleepingComputer",
-      "Global Tech"
-    ],
-    "content": "\n                      <p>NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation.</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>BleepingComputer</em> in New York City, New York, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on BleepingComputer &rarr;\n                        </a>\n                      </div>\n                    "
-  },
-  {
-    "id": "macos-27-vs-linux-performance-with-the-apple-m4-on-grav",
-    "title": "macOS 27 vs. Linux Performance With The Apple M4 On Gravity Linux",
+    "id": "intel-xe3-graphics-on-linux-see-up-to-12-6-performance-",
+    "title": "Intel Xe3 Graphics On Linux See Up To +12.6% Performance From One Line Of Code",
     "category": "Linux & Open Source",
     "date": "December 17, 2026",
     "isoDate": "2026-12-17",
@@ -278,20 +278,20 @@ const NEWS_DATA = [
     "author": "Phoronix Editorial",
     "source": "Phoronix",
     "location": "Chicago, Illinois, USA",
-    "sourceUrl": "https://www.phoronix.com/review/macos-gravity-linux-m4",
+    "sourceUrl": "https://www.phoronix.com/news/Intel-Xe3-Subgroup-32",
     "imageUrl": "https://images.unsplash.com/photo-1629654297299-c8506221ca97?auto=format&fit=crop&w=1000&q=80",
     "featured": false,
-    "summary": "While Asahi Linux isn't yet officially supporting Apple M4 Macs and the upstream Linux kernel currently has only very basic support for the Apple M4 for being aboe to boot the kernel but not much more, Gravity Linux recently announced Apple M4 hardware support. Gravity Linux laun...",
+    "summary": "For those on Intel Xe3 graphics with Panther Lake or Wildcat Lake as well as affecting Intel graphics hardware moving forward like Xe3P, altering what amounts to a single line of code is showing some nice performance gains for Intel Linux gaming",
     "tags": [
       "Linux & Open Source",
       "Phoronix",
       "Global Tech"
     ],
-    "content": "\n                      <p>While Asahi Linux isn&#x27;t yet officially supporting Apple M4 Macs and the upstream Linux kernel currently has only very basic support for the Apple M4 for being aboe to boot the kernel but not much more, Gravity Linux recently announced Apple M4 hardware support. Gravity Linux launched a few months ago with a focus on enabling Apple M4 and newer while leveraging AI to deliver results. With Gravity Linux recently announcing its Apple M4 support ready, I decided to try it out on an Apple Mac Mini M4 to see how it&#x27;s working and performing against macOS 27 Golden Gate.</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>Phoronix</em> in Chicago, Illinois, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.phoronix.com/review/macos-gravity-linux-m4\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on Phoronix &rarr;\n                        </a>\n                      </div>\n                    "
+    "content": "\n                      <p>For those on Intel Xe3 graphics with Panther Lake or Wildcat Lake as well as affecting Intel graphics hardware moving forward like Xe3P, altering what amounts to a single line of code is showing some nice performance gains for Intel Linux gaming</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>Phoronix</em> in Chicago, Illinois, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.phoronix.com/news/Intel-Xe3-Subgroup-32\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on Phoronix &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
-    "id": "systemd-263-released-with-initial-rust-code-other-new-a",
-    "title": "systemd 263 Released With Initial Rust Code & Other New Additions",
+    "id": "intel-releases-slim-bootloader-26-06-with-new-platform-",
+    "title": "Intel Releases Slim Bootloader 26.06 With New Platform Support & Capabilities",
     "category": "Linux & Open Source",
     "date": "December 17, 2026",
     "isoDate": "2026-12-17",
@@ -299,20 +299,20 @@ const NEWS_DATA = [
     "author": "Phoronix Editorial",
     "source": "Phoronix",
     "location": "Chicago, Illinois, USA",
-    "sourceUrl": "https://www.phoronix.com/news/systemd-263",
+    "sourceUrl": "https://www.phoronix.com/news/Slim-Bootloader-26.06",
     "imageUrl": "https://images.unsplash.com/photo-1629654297299-c8506221ca97?auto=format&fit=crop&w=1000&q=80",
     "featured": false,
-    "summary": "Systemd 263 is out as stable as the first version of this Linux init system where programs can now be written in the Rust programming language but not yet any core code in Rust",
+    "summary": "It's been quite a while since hearing much out of Slim Bootloader as the open-source project started by Intel back in 2018 as an EFI implementation based on Coreboot and designed to be secure, lightweight, and optimized",
     "tags": [
       "Linux & Open Source",
       "Phoronix",
       "Global Tech"
     ],
-    "content": "\n                      <p>Systemd 263 is out as stable as the first version of this Linux init system where programs can now be written in the Rust programming language but not yet any core code in Rust</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>Phoronix</em> in Chicago, Illinois, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.phoronix.com/news/systemd-263\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on Phoronix &rarr;\n                        </a>\n                      </div>\n                    "
+    "content": "\n                      <p>It&#x27;s been quite a while since hearing much out of Slim Bootloader as the open-source project started by Intel back in 2018 as an EFI implementation based on Coreboot and designed to be secure, lightweight, and optimized</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>Phoronix</em> in Chicago, Illinois, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.phoronix.com/news/Slim-Bootloader-26.06\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on Phoronix &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
-    "id": "amd-gfx1260-appears-in-llvm-git-for-future-amd-apu-with",
-    "title": "AMD GFX1260 Appears In LLVM Git For Future AMD APU With Instinct 400 Like Capabilities",
+    "id": "ubuntu-27-04-snapshot-2-released-for-testing",
+    "title": "Ubuntu 27.04 Snapshot 2 Released For Testing",
     "category": "Linux & Open Source",
     "date": "December 17, 2026",
     "isoDate": "2026-12-17",
@@ -320,16 +320,16 @@ const NEWS_DATA = [
     "author": "Phoronix Editorial",
     "source": "Phoronix",
     "location": "Chicago, Illinois, USA",
-    "sourceUrl": "https://www.phoronix.com/news/AMD-GFX1260-LLVM",
+    "sourceUrl": "https://www.phoronix.com/news/Ubuntu-27.04-Snapshot-2",
     "imageUrl": "https://images.unsplash.com/photo-1629654297299-c8506221ca97?auto=format&fit=crop&w=1000&q=80",
     "featured": false,
-    "summary": "A new AMD GFX12 target was merged today to LLVM Git... GFX1260. The Radeon RX 9000 series / RDNA4 is GFX12.0 (GFX1200), there has been a GFX12.1 (GFX1210) variant that isn't clear for any released product yet, and then GFX1250 came about for the Instinct MI400 series. GFX13 meanw...",
+    "summary": "Ubuntu 27.04 \"second T-Rex\" Snapshot 2 is now available for testing as the newest monthly snapshot of this next Ubuntu Linux release",
     "tags": [
       "Linux & Open Source",
       "Phoronix",
       "Global Tech"
     ],
-    "content": "\n                      <p>A new AMD GFX12 target was merged today to LLVM Git... GFX1260. The Radeon RX 9000 series / RDNA4 is GFX12.0 (GFX1200), there has been a GFX12.1 (GFX1210) variant that isn&#x27;t clear for any released product yet, and then GFX1250 came about for the Instinct MI400 series. GFX13 meanwhile is for upcoming RDNA5 GPUs. This new GFX1260 is some yet-to-be-disclosed graphics processor for an APU</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>Phoronix</em> in Chicago, Illinois, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.phoronix.com/news/AMD-GFX1260-LLVM\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on Phoronix &rarr;\n                        </a>\n                      </div>\n                    "
+    "content": "\n                      <p>Ubuntu 27.04 &quot;second T-Rex&quot; Snapshot 2 is now available for testing as the newest monthly snapshot of this next Ubuntu Linux release</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>Phoronix</em> in Chicago, Illinois, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.phoronix.com/news/Ubuntu-27.04-Snapshot-2\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on Phoronix &rarr;\n                        </a>\n                      </div>\n                    "
   }
 ];
 
