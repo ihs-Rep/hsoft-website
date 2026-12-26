@@ -8,7 +8,7 @@
  * - Phoronix, Kernel.org (Linux & Systems Architecture)
  * - Ars Technica, The Register (Enterprise Cloud & Networking)
  * 
- * Last Editorial Sync: December 25, 2026 18:25:47 UTC
+ * Last Editorial Sync: December 26, 2026 04:54:25 UTC
  */
 
 const NEWS_DATA = [
@@ -16,8 +16,8 @@ const NEWS_DATA = [
     "id": "slcert-national-cybersecurity-advisory-critical-infrastructure",
     "title": "Sri Lanka CERT Issues National Advisory on Critical Windows & Linux Endpoint Security",
     "category": "Cybersecurity",
-    "date": "December 25, 2026",
-    "isoDate": "2026-12-25",
+    "date": "December 26, 2026",
+    "isoDate": "2026-12-26",
     "readTime": "3 min read",
     "author": "National Incident Coordination",
     "source": "Sri Lanka CERT | CC",
@@ -38,8 +38,8 @@ const NEWS_DATA = [
     "id": "colombo-tech-city-subsea-cable-digital-infrastructure-expansion",
     "title": "Sri Lanka Expands South Asian Cloud Gateway with Direct High-Capacity Subsea Cable Hub",
     "category": "Cloud & Enterprise IT",
-    "date": "December 24, 2026",
-    "isoDate": "2026-12-24",
+    "date": "December 25, 2026",
+    "isoDate": "2026-12-25",
     "readTime": "4 min read",
     "author": "Telecommunications Regulatory Authority",
     "source": "Colombo Tech Authority",
@@ -60,8 +60,8 @@ const NEWS_DATA = [
     "id": "cbsl-fintech-zero-trust-endpoint-directive-2026",
     "title": "Central Bank of Sri Lanka Mandates Strict Host-Level Firewall & Telemetry Auditing",
     "category": "Cybersecurity",
-    "date": "December 24, 2026",
-    "isoDate": "2026-12-24",
+    "date": "December 25, 2026",
+    "isoDate": "2026-12-25",
     "readTime": "3 min read",
     "author": "Payments & Settlements Dept",
     "source": "CBSL FinTech Oversight",
@@ -82,8 +82,8 @@ const NEWS_DATA = [
     "id": "sri-lanka-national-digital-identity-data-privacy-safeguards",
     "title": "Sri Lanka Enacts Enhanced Data Protection Compliance for Digital Public Infrastructure",
     "category": "Cybersecurity",
-    "date": "December 23, 2026",
-    "isoDate": "2026-12-23",
+    "date": "December 24, 2026",
+    "isoDate": "2026-12-24",
     "readTime": "3 min read",
     "author": "Data Protection Authority",
     "source": "DPA Sri Lanka",
@@ -99,6 +99,48 @@ const NEWS_DATA = [
       "Data Security"
     ],
     "content": "\n          <p>The Data Protection Authority of Sri Lanka has published its comprehensive operational guidelines for enterprise data processors under the provisions of the Personal Data Protection Act (PDPA).</p>\n          \n          <h2>Workstation Privacy &amp; Offline Storage</h2>\n          <p>Organizations managing customer archives are strongly encouraged to deploy local offline backup solutions, eliminating unnecessary cloud exposure and safeguarding confidential user records through client-side encryption.</p>\n        "
+  },
+  {
+    "id": "interpol-led-cyber-fraud-operation-seizes-142-million-i",
+    "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+    "category": "Cybersecurity",
+    "date": "December 26, 2026",
+    "isoDate": "2026-12-26",
+    "readTime": "3 min read",
+    "author": "The Hacker News Editorial",
+    "source": "The Hacker News",
+    "location": "San Francisco, California, USA",
+    "sourceUrl": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha71F6gEIq3KLJzbk5w4PMcjDpVN5Dx6Lf_dwRSQZfAg-78sWmGbcYJdefTaZXK70mWMKnATdcLr0WIwnetOghUVFI3lL1WRd7lrTomhy59uT5__oADJLWPXEv5mbVo7wyMzHBIDYGACCKrZlp3WLGZyz_aFJCdD3sgv02YSgYPxIS1nOdsJaGvbTPTr5H/s1600/1000132574.png",
+    "featured": false,
+    "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July ...",
+    "tags": [
+      "Cybersecurity",
+      "The Hacker News",
+      "Global Tech"
+    ],
+    "content": "\n                      <p>A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>The Hacker News</em> in San Francisco, California, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on The Hacker News &rarr;\n                        </a>\n                      </div>\n                    "
+  },
+  {
+    "id": "attacker-abuses-university-s-firewall-in-wordpress-camp",
+    "title": "Attacker Abuses University\u2019s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+    "category": "Cybersecurity",
+    "date": "December 25, 2026",
+    "isoDate": "2026-12-25",
+    "readTime": "3 min read",
+    "author": "The Hacker News Editorial",
+    "source": "The Hacker News",
+    "location": "San Francisco, California, USA",
+    "sourceUrl": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAXWFfXP2r9CM4SreXKkXvFunBN8DqblHrS3vnr_PTPAE1XTVu5KhNBmNuF1-s2szW22ejXm9BJ7GqNiNld_6kiXiX_IwKOJiOndlRzxOx1vAQ4aeCTkBbDR5ErJRd8MOxsj2iNEZ5G0omMfc1jN5RC3xJCFVfPmDe0zlW_NFQf43O1AxNeiG4iPR87IZt/s1600/wordpress-exploit.jpg",
+    "featured": false,
+    "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to a...",
+    "tags": [
+      "Cybersecurity",
+      "The Hacker News",
+      "Global Tech"
+    ],
+    "content": "\n                      <p>Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university&#x27;s network as attack infrastructure to target WordPress websites. &quot;The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,&quot; Censys researchers Andrew Northern and</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>The Hacker News</em> in San Francisco, California, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on The Hacker News &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
     "id": "hackers-exploit-coinbase-deposit-processing-bug-to-stea",
@@ -141,48 +183,6 @@ const NEWS_DATA = [
       "Global Tech"
     ],
     "content": "\n                      <p>Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool&#x27;s PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships. Updating the usual</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>The Hacker News</em> in San Francisco, California, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on The Hacker News &rarr;\n                        </a>\n                      </div>\n                    "
-  },
-  {
-    "id": "lazarus-deploys-rewritten-blindingcan-with-tools-to-dec",
-    "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-    "category": "Cybersecurity",
-    "date": "December 25, 2026",
-    "isoDate": "2026-12-25",
-    "readTime": "3 min read",
-    "author": "The Hacker News Editorial",
-    "source": "The Hacker News",
-    "location": "San Francisco, California, USA",
-    "sourceUrl": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGcwDxb6QWsP2-HgWeC8ocda224r38JJNJEy54e9qhWOEcyFyWUQlziY_JnwbSKFMhD-_SZmuhGf4pZRk_z1EGboeFdGptVLb4mbaH-NA-Tslp_jDSrKqy_G3W2N2kwqkWZ6avjdw5KRjMGyi4ZUFEmX2VMfDE1sMaiXizQB8gvQ0m35zgHAFHSntHugJw/s1600/chrome-passwords.jpg",
-    "featured": false,
-    "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlie...",
-    "tags": [
-      "Cybersecurity",
-      "The Hacker News",
-      "Global Tech"
-    ],
-    "content": "\n                      <p>Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. &quot;It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>The Hacker News</em> in San Francisco, California, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on The Hacker News &rarr;\n                        </a>\n                      </div>\n                    "
-  },
-  {
-    "id": "researcher-finds-3-wolfssl-client-certificate-bypasses-",
-    "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-    "category": "Cybersecurity",
-    "date": "December 25, 2026",
-    "isoDate": "2026-12-25",
-    "readTime": "3 min read",
-    "author": "The Hacker News Editorial",
-    "source": "The Hacker News",
-    "location": "San Francisco, California, USA",
-    "sourceUrl": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgffQPfSQJTRJFaTYC76SEjUnAO5U5pSOooDAzcM9lVDpc4NR1dLnLFt1jUW1yGvCumPT0wN0tzyh40Er5X4C8Ps9NaaLbO8MxMZj80J_PXPs5bndpCa-KqiOCsuso7fHkUB92fsKfO8iTwAruXixPrZN9g9mMYbUvQTNDNnGOm4RnbVt74HfniVDAJUso/s1600/wolfssl.jpg",
-    "featured": false,
-    "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three way...",
-    "tags": [
-      "Cybersecurity",
-      "The Hacker News",
-      "Global Tech"
-    ],
-    "content": "\n                      <p>An nginx server that rejected a client&#x27;s certificate accepted the same client&#x27;s next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>The Hacker News</em> in San Francisco, California, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on The Hacker News &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
     "id": "google-finds-year-old-anacron-backdoor-affecting-debian",
@@ -269,8 +269,8 @@ const NEWS_DATA = [
     "content": "\n                      <p>Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers.</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>BleepingComputer</em> in New York City, New York, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on BleepingComputer &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
-    "id": "openzfs-2-4-vs-bcachefs-1-40-vs-linux-7-4-s-ext4-f2fs-b",
-    "title": "OpenZFS 2.4 vs. Bcachefs 1.40 vs. Linux 7.4's EXT4 / F2FS / Btrfs / XFS Benchmarks",
+    "id": "linux-7-5-hears-a-lot-of-sound-driver-activity-from-ai-",
+    "title": "Linux 7.5 Hears A Lot Of Sound Driver Activity From AI/LLMs",
     "category": "Linux & Open Source",
     "date": "December 25, 2026",
     "isoDate": "2026-12-25",
@@ -278,20 +278,20 @@ const NEWS_DATA = [
     "author": "Phoronix Editorial",
     "source": "Phoronix",
     "location": "Chicago, Illinois, USA",
-    "sourceUrl": "https://www.phoronix.com/review/bcachefs-openzfs-2026",
+    "sourceUrl": "https://www.phoronix.com/news/Linux-7.5-Sound",
     "imageUrl": "https://images.unsplash.com/photo-1629654297299-c8506221ca97?auto=format&fit=crop&w=1000&q=80",
     "featured": false,
-    "summary": "Following the recent Bcachefs 1.40 benchmarks of that new Bcachefs file-system version rewritten entirely in Rust compared to Bcachefs 1.39, I then tested other up-to-date Linux file-system options including fellow out-of-tree file-system OpenZFS 2.4.5. OpenZFS and Bcachefs were ...",
+    "summary": "The Linux sound subsystem changes were merged this week for the ongoing v7.5 kernel. As with recent kernel versions, the sound subsystem continues seeing a lot of code churn as a result of 2026's AI/LLM activity",
     "tags": [
       "Linux & Open Source",
       "Phoronix",
       "Global Tech"
     ],
-    "content": "\n                      <p>Following the recent Bcachefs 1.40 benchmarks of that new Bcachefs file-system version rewritten entirely in Rust compared to Bcachefs 1.39, I then tested other up-to-date Linux file-system options including fellow out-of-tree file-system OpenZFS 2.4.5. OpenZFS and Bcachefs were benchmarked up against Linux 7.4&#x27;s in-tree EXT4, F2FS, Btrfs, and XFS file-systems.</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>Phoronix</em> in Chicago, Illinois, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.phoronix.com/review/bcachefs-openzfs-2026\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on Phoronix &rarr;\n                        </a>\n                      </div>\n                    "
+    "content": "\n                      <p>The Linux sound subsystem changes were merged this week for the ongoing v7.5 kernel. As with recent kernel versions, the sound subsystem continues seeing a lot of code churn as a result of 2026&#x27;s AI/LLM activity</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>Phoronix</em> in Chicago, Illinois, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.phoronix.com/news/Linux-7.5-Sound\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on Phoronix &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
-    "id": "ruby-4-1-released-with-faster-zjit-lower-ram-use-pqc",
-    "title": "Ruby 4.1 Released With Faster ZJIT, Lower RAM Use & PQC",
+    "id": "google-s-gfxstream-for-vulkan-in-vms-removed-for-mesa-2",
+    "title": "Google's GFXSTREAM For Vulkan In VMs Removed For Mesa 27.0 To Focus On Venus",
     "category": "Linux & Open Source",
     "date": "December 25, 2026",
     "isoDate": "2026-12-25",
@@ -299,20 +299,20 @@ const NEWS_DATA = [
     "author": "Phoronix Editorial",
     "source": "Phoronix",
     "location": "Chicago, Illinois, USA",
-    "sourceUrl": "https://www.phoronix.com/news/Ruby-4.1-Released",
+    "sourceUrl": "https://www.phoronix.com/news/Mesa-27.0-Drops-GFXSTREAM",
     "imageUrl": "https://images.unsplash.com/photo-1629654297299-c8506221ca97?auto=format&fit=crop&w=1000&q=80",
     "featured": false,
-    "summary": "The Ruby programming language is out with its newest annual feature release aligned with Christmas. Building off last year's Ruby 4.0, Ruby 4.1 brings more improvements to its just-in-time (JIT) engine as well as lower memory use and post-quantum cryptography support",
+    "summary": "A Christmas Day merge to Mesa 27.0 dropped GFXSTREAM. GFXSTREAM is an open-source Vulkan virtualization driver implementation in Mesa that was developed by Google and upstreamed two years ago into Mesa. GFXSTREAM serializes and forwards the graphics API calls from a guest to the ...",
     "tags": [
       "Linux & Open Source",
       "Phoronix",
       "Global Tech"
     ],
-    "content": "\n                      <p>The Ruby programming language is out with its newest annual feature release aligned with Christmas. Building off last year&#x27;s Ruby 4.0, Ruby 4.1 brings more improvements to its just-in-time (JIT) engine as well as lower memory use and post-quantum cryptography support</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>Phoronix</em> in Chicago, Illinois, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.phoronix.com/news/Ruby-4.1-Released\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on Phoronix &rarr;\n                        </a>\n                      </div>\n                    "
+    "content": "\n                      <p>A Christmas Day merge to Mesa 27.0 dropped GFXSTREAM. GFXSTREAM is an open-source Vulkan virtualization driver implementation in Mesa that was developed by Google and upstreamed two years ago into Mesa. GFXSTREAM serializes and forwards the graphics API calls from a guest to the host. But now over lack of maintenance and there being the Venus alternative as well in Mesa, it&#x27;s been removed for the next major Mesa release</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>Phoronix</em> in Chicago, Illinois, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.phoronix.com/news/Mesa-27.0-Drops-GFXSTREAM\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on Phoronix &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
-    "id": "linux-7-5-adapts-to-intel-tdx-modules-growing-too-large",
-    "title": "Linux 7.5 Adapts To Intel TDX Modules Growing Too Large",
+    "id": "amd-enhanced-smt-protection-for-guest-vms-now-present-i",
+    "title": "AMD Enhanced SMT Protection For Guest VMs Now Present In Linux 7.5",
     "category": "Linux & Open Source",
     "date": "December 25, 2026",
     "isoDate": "2026-12-25",
@@ -320,16 +320,16 @@ const NEWS_DATA = [
     "author": "Phoronix Editorial",
     "source": "Phoronix",
     "location": "Chicago, Illinois, USA",
-    "sourceUrl": "https://www.phoronix.com/news/Linux-7.5-Intel-TDX",
+    "sourceUrl": "https://www.phoronix.com/news/AMD-Guest-ESMTP-Linux-7.5",
     "imageUrl": "https://images.unsplash.com/photo-1629654297299-c8506221ca97?auto=format&fit=crop&w=1000&q=80",
     "featured": false,
-    "summary": "The software modules for Intel Trust Domain Extensions (TDX) have grown too large with more features being tacked on that the original Linux ABI for them is no longer compatible with future releases. For Linux 7.5 the kernel is now coping with a new ABI for handling the increased...",
+    "summary": "The past few months has seen AMD Linux engineers working on supporting Enhanced SMT Protection \"ESMTP\" for SEV-SNP running virtual machines. For Linux 7.5, the guest VM support for ESMTP is now in place",
     "tags": [
       "Linux & Open Source",
       "Phoronix",
       "Global Tech"
     ],
-    "content": "\n                      <p>The software modules for Intel Trust Domain Extensions (TDX) have grown too large with more features being tacked on that the original Linux ABI for them is no longer compatible with future releases. For Linux 7.5 the kernel is now coping with a new ABI for handling the increased size of TDX modules</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>Phoronix</em> in Chicago, Illinois, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.phoronix.com/news/Linux-7.5-Intel-TDX\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on Phoronix &rarr;\n                        </a>\n                      </div>\n                    "
+    "content": "\n                      <p>The past few months has seen AMD Linux engineers working on supporting Enhanced SMT Protection &quot;ESMTP&quot; for SEV-SNP running virtual machines. For Linux 7.5, the guest VM support for ESMTP is now in place</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>Phoronix</em> in Chicago, Illinois, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.phoronix.com/news/AMD-Guest-ESMTP-Linux-7.5\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on Phoronix &rarr;\n                        </a>\n                      </div>\n                    "
   }
 ];
 
