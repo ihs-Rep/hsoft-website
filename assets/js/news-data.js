@@ -8,7 +8,7 @@
  * - Phoronix, Kernel.org (Linux & Systems Architecture)
  * - Ars Technica, The Register (Enterprise Cloud & Networking)
  * 
- * Last Editorial Sync: January 01, 2027 05:44:12 UTC
+ * Last Editorial Sync: January 01, 2027 19:31:56 UTC
  */
 
 const NEWS_DATA = [
@@ -101,8 +101,8 @@ const NEWS_DATA = [
     "content": "\n          <p>The Data Protection Authority of Sri Lanka has published its comprehensive operational guidelines for enterprise data processors under the provisions of the Personal Data Protection Act (PDPA).</p>\n          \n          <h2>Workstation Privacy &amp; Offline Storage</h2>\n          <p>Organizations managing customer archives are strongly encouraged to deploy local offline backup solutions, eliminating unnecessary cloud exposure and safeguarding confidential user records through client-side encryption.</p>\n        "
   },
   {
-    "id": "threatsday-fbi-data-breach-record-openssh-fixes-ai-run-",
-    "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+    "id": "ai-powered-autonomous-pentesting-in-2027-why-proof-of-e",
+    "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
     "category": "Cybersecurity",
     "date": "January 01, 2027",
     "isoDate": "2027-01-01",
@@ -110,79 +110,100 @@ const NEWS_DATA = [
     "author": "The Hacker News Editorial",
     "source": "The Hacker News",
     "location": "San Francisco, California, USA",
-    "sourceUrl": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPnbazKB4VuY65Vp3PzRDbZ_N-Cb41YjnQHlH71q8Ppv53zFqj6GV_R__oApE0bqlxXKVsCsK1eYpu5U9Y_EfMOvlbYzHZ2Gu4WWjZXlcNeGmXkb93VtdZQx_dMCsaZycT2pAsLoCWo2QdVD-4wDG4D4HqscmHisS4CXYQog7-4uSEkfnpOj-B6Y0SaLsR/s1600/tt-day.jpg",
+    "sourceUrl": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiIw9b-L8QkocMTgsIrUYkcz1tBTZu4jhNIeT34U3Qipjdhm7tKFTAxzyM5D4dxLSdwojvQqAW4bnA1e5ShcyDwaAsjbpWKkiEyiJmG6nHuZdUhrRg_YiXcUkLFe6PuqCJlhBL4rD-aonmjQ0oLB-CkxyvcQw0PEyFZq2Lgyg-GNRSD2c5M-xzzcLMDwSo/s1600/breachlocks.jpg",
     "featured": false,
-    "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing...",
+    "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetrati...",
     "tags": [
       "Cybersecurity",
       "The Hacker News",
       "Global Tech"
     ],
-    "content": "\n                      <p>Some of the software showing up in this week&#x27;s crime reports is stuff you&#x27;d happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI is making things messier in both directions. Researchers are finding bugs faster, criminals are</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>The Hacker News</em> in San Francisco, California, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on The Hacker News &rarr;\n                        </a>\n                      </div>\n                    "
+    "content": "\n                      <p>Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the pace of new application updates and releases, infrastructure changes, and</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>The Hacker News</em> in San Francisco, California, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on The Hacker News &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
-    "id": "zerotier-discloses-breach-linked-to-suspected-zero-day-",
-    "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+    "id": "projectdiscovery-s-own-ai-agents-push-credential-steali",
+    "title": "ProjectDiscovery\u2019s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
     "category": "Cybersecurity",
-    "date": "December 31, 2026",
-    "isoDate": "2026-12-31",
+    "date": "January 01, 2027",
+    "isoDate": "2027-01-01",
     "readTime": "3 min read",
     "author": "The Hacker News Editorial",
     "source": "The Hacker News",
     "location": "San Francisco, California, USA",
-    "sourceUrl": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKwIBLoVFPJQfW-Txeu4HEKZ0ieC2oBKZ0VlVUgDAtxZPtKfxiKN8KKqzTnp4snEHaKuxqkRpGvI7LupC99XHoTUagF8y0UaRpwwkqPccxIxEukWY4jWYjX9Gfde6gnIftp6kzVhmkqV8Vr3mqxj53sxUr_xtsVZWohBVyfva0gpbMfVzZgGUR9YelNEWZ/s1600/zero.jpg",
+    "sourceUrl": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1UeENH2qg1X8_9Hw18tTMEMdPh2O3aTgxf5s5v18h6d6kuMY2zvGw3JjhLOsld8DiUrfOUdExcDsrmjrHM8n3ZfcT2pDHtUDgFS7o4AZeV6gcT_XeVRh4_M6FIc0OCrWgmckUiL6QK0ZM8y5V9Ylni3PV9j3q6dL3P3agv0yvlf_M3FYT4ZyN8gFevs2R/s1600/1000136522.png",
     "featured": false,
-    "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2...",
+    "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious...",
     "tags": [
       "Cybersecurity",
       "The Hacker News",
       "Global Tech"
     ],
-    "content": "\n                      <p>ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network, databases and limited billing data, and potentially code repositories. In</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>The Hacker News</em> in San Francisco, California, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on The Hacker News &rarr;\n                        </a>\n                      </div>\n                    "
+    "content": "\n                      <p>ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own &quot;Hugging Face moment&quot; after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates. The cybersecurity company blamed the incident on an internal red team exercise and</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>The Hacker News</em> in San Francisco, California, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on The Hacker News &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
-    "id": "github-rushes-to-fix-flaw-that-could-compromise-ci-cd-w",
-    "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+    "id": "anthropic-admits-sharing-claude-chat-titles-with-fraud-",
+    "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
     "category": "Cybersecurity",
-    "date": "December 31, 2026",
-    "isoDate": "2026-12-31",
+    "date": "January 01, 2027",
+    "isoDate": "2027-01-01",
     "readTime": "3 min read",
     "author": "The Hacker News Editorial",
     "source": "The Hacker News",
     "location": "San Francisco, California, USA",
-    "sourceUrl": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhR84uk7_7F9BI0Fzr16wLLGmmOUPgYYXLMRaYYb6ECnOxQtLhmvx37-61pcXj-ZsWiEgD4OrvNCDgKtVOeiyGujk1ixvq0645vU-CyRGaYb0i3La3EHpPh-VNp2FhEH6S21utGDlcxI0-Ct3rmwC7xOpFj25A_TphjTvvmD1zMi1aZwRkkhQ4E6cpsn9dG/s1600/github-actions-flaw.jpg",
+    "sourceUrl": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQxKnpX6dxunqysy-rtmzJUg6IOMq0YPOlTHRW3TC0e4x0dCK87oXUcoz-FHNtOm4qUyfDVivu3FdxJ1-V4NOefRoWSh1zhGx8ZOUAuPJSRAI275nPDNPOl9R03Fkz-HSYqNwh0p85w2lNAakMEEiqN8HYLtlLJ9OWu2kSs9s-Pihjw8oFHE8TEP0lpRM7/s1600/1000136519.jpg",
     "featured": false,
-    "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise c...",
+    "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we unintentionally sent c...",
     "tags": [
       "Cybersecurity",
       "The Hacker News",
       "Global Tech"
     ],
-    "content": "\n                      <p>GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. &quot;Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows,&quot; Vladimir Fedorov, GitHub&#x27;s Chief Technology Officer, said in an X post. &quot;We took</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>The Hacker News</em> in San Francisco, California, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on The Hacker News &rarr;\n                        </a>\n                      </div>\n                    "
+    "content": "\n                      <p>Anthropic has confirmed that it &quot;unintentionally&quot; transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. &quot;We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud,&quot; the artificial</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>The Hacker News</em> in San Francisco, California, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on The Hacker News &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
-    "id": "anthropic-also-faced-cyberattack-similar-to-one-that-le",
-    "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google\u2019s Gemini 4 Code Theft",
+    "id": "foxit-confirms-admin-console-breach-urges-microsoft-ent",
+    "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
     "category": "Cybersecurity",
-    "date": "December 31, 2026",
-    "isoDate": "2026-12-31",
+    "date": "January 01, 2027",
+    "isoDate": "2027-01-01",
     "readTime": "3 min read",
     "author": "The Hacker News Editorial",
     "source": "The Hacker News",
     "location": "San Francisco, California, USA",
-    "sourceUrl": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzs3XHq0IhYwcT0H6_jH-BB8VhjiBQk84lWMgaCLjsN17LEw2HJq_nsZ7OZO2yjLehV5Ivn3b7lEYb8NenP80p5U8IzGYl1VAfwRU1MiuVgPwAEW4IKYSXwan5cJMaDOyDau2FIZ9fuy8eGE1QJz8QAISWvbK1FCCmN02GC9s9r4ymSR5QrXyFmvbTWD1l/s1600/claude-ai-attack.jpg",
+    "sourceUrl": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuabpgWW_P8VyF_uVYeygyI5lNKB6wkjg_yOjtwMrpdc6TZ6ehnpPXfgOPgkR7RwYwOROtN96BbIF-UhxklIsOmjbRr5tBTpoByHb2_d5yvOCF7fyKUSUth9BgaH1Gz0bow2pF2TEQu0cp1mo8fxAT_2AJyLy0QWqmZWSW1_Tp9bHp6OXnU775w00e_xBI/s1600/1000136494.png",
     "featured": false,
-    "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar wi...",
+    "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit...",
     "tags": [
       "Cybersecurity",
       "The Hacker News",
       "Global Tech"
     ],
-    "content": "\n                      <p>Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter. There is no evidence that the incident had any material impact, with no source code, customer or</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>The Hacker News</em> in San Francisco, California, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on The Hacker News &rarr;\n                        </a>\n                      </div>\n                    "
+    "content": "\n                      <p>Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. &quot;Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials,&quot; the company said in an advisory.</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>The Hacker News</em> in San Francisco, California, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on The Hacker News &rarr;\n                        </a>\n                      </div>\n                    "
+  },
+  {
+    "id": "new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-s",
+    "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+    "category": "Cybersecurity",
+    "date": "January 01, 2027",
+    "isoDate": "2027-01-01",
+    "readTime": "3 min read",
+    "author": "BleepingComputer Editorial",
+    "source": "BleepingComputer",
+    "location": "New York City, New York, USA",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+    "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1000&q=80",
+    "featured": false,
+    "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts.",
+    "tags": [
+      "Cybersecurity",
+      "BleepingComputer",
+      "Global Tech"
+    ],
+    "content": "\n                      <p>A new iOS 27 exploit kit named &quot;d0wnp0ur&quot; is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts.</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>BleepingComputer</em> in New York City, New York, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on BleepingComputer &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
     "id": "virginia-declares-state-of-emergency-over-escalating-ai",
@@ -248,88 +269,67 @@ const NEWS_DATA = [
     "content": "\n                      <p>Nearly 9 million email addresses from Vail Resorts&#x27; systems have been leaked after the Inception extortion gang published stolen data.</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>BleepingComputer</em> in New York City, New York, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on BleepingComputer &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
-    "id": "zoho-confirms-data-breach-after-hackers-compromise-empl",
-    "title": "Zoho confirms data breach after hackers compromise employee accounts",
-    "category": "Cybersecurity",
-    "date": "December 31, 2026",
-    "isoDate": "2026-12-31",
-    "readTime": "3 min read",
-    "author": "BleepingComputer Editorial",
-    "source": "BleepingComputer",
-    "location": "New York City, New York, USA",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
-    "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1000&q=80",
-    "featured": false,
-    "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack.",
-    "tags": [
-      "Cybersecurity",
-      "BleepingComputer",
-      "Global Tech"
-    ],
-    "content": "\n                      <p>Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack.</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>BleepingComputer</em> in New York City, New York, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on BleepingComputer &rarr;\n                        </a>\n                      </div>\n                    "
-  },
-  {
-    "id": "linux-7-5-finally-enables-hdr-support-for-pre-icelake-i",
-    "title": "Linux 7.5 Finally Enables HDR Support For Pre-Icelake Intel Laptops",
+    "id": "linux-7-5-continues-hardening-the-network-code-against-",
+    "title": "Linux 7.5 Continues Hardening The Network Code Against Malicious APs",
     "category": "Linux & Open Source",
-    "date": "December 31, 2026",
-    "isoDate": "2026-12-31",
+    "date": "January 01, 2027",
+    "isoDate": "2027-01-01",
     "readTime": "3 min read",
     "author": "Phoronix Editorial",
     "source": "Phoronix",
     "location": "Chicago, Illinois, USA",
-    "sourceUrl": "https://www.phoronix.com/news/Linux-7.5-Older-Laptops-HDR",
+    "sourceUrl": "https://www.phoronix.com/news/Linux-7.5-More-Networking",
     "imageUrl": "https://images.unsplash.com/photo-1629654297299-c8506221ca97?auto=format&fit=crop&w=1000&q=80",
     "featured": false,
-    "summary": "While Intel has been supporting High Dynamic Range (HDR) with their newer generations of iGPUs/dGPUs, a limitation not widely published was that it hasn't worked for older Intel laptops with pre-Icelake hardware. But should you have one of those early eDP laptop panels with HDR c...",
+    "summary": "Fueled on by AI/LLMs, in recent months the Linux networking subsystem and the various WiFi drivers have seen various fixes to protect against malicious access points. That work has continued with Linux 7.5 seeing more hardening against malicious WiFi APs",
     "tags": [
       "Linux & Open Source",
       "Phoronix",
       "Global Tech"
     ],
-    "content": "\n                      <p>While Intel has been supporting High Dynamic Range (HDR) with their newer generations of iGPUs/dGPUs, a limitation not widely published was that it hasn&#x27;t worked for older Intel laptops with pre-Icelake hardware. But should you have one of those early eDP laptop panels with HDR capabilities prior to Icelake, Linux 7.5 should hopefully now provide HDR support</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>Phoronix</em> in Chicago, Illinois, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.phoronix.com/news/Linux-7.5-Older-Laptops-HDR\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on Phoronix &rarr;\n                        </a>\n                      </div>\n                    "
+    "content": "\n                      <p>Fueled on by AI/LLMs, in recent months the Linux networking subsystem and the various WiFi drivers have seen various fixes to protect against malicious access points. That work has continued with Linux 7.5 seeing more hardening against malicious WiFi APs</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>Phoronix</em> in Chicago, Illinois, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.phoronix.com/news/Linux-7.5-More-Networking\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on Phoronix &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
-    "id": "intel-arc-b580-battlemage-performance-up-55-on-linux-ov",
-    "title": "Intel Arc B580 Battlemage Performance Up 55% On Linux Over Last Year",
+    "id": "igalia-continues-improving-amdgpu-hdr-linux-support",
+    "title": "Igalia Continues Improving AMDGPU HDR Linux Support",
     "category": "Linux & Open Source",
-    "date": "December 31, 2026",
-    "isoDate": "2026-12-31",
+    "date": "January 01, 2027",
+    "isoDate": "2027-01-01",
     "readTime": "3 min read",
     "author": "Phoronix Editorial",
     "source": "Phoronix",
     "location": "Chicago, Illinois, USA",
-    "sourceUrl": "https://www.phoronix.com/review/intel-arc-battlemage-linux-2026",
+    "sourceUrl": "https://www.phoronix.com/news/AMDGPU-HDR-Better-2027",
     "imageUrl": "https://images.unsplash.com/photo-1629654297299-c8506221ca97?auto=format&fit=crop&w=1000&q=80",
     "featured": false,
-    "summary": "Motivated by the recent, impressive performance gains for Intel's Jay compiler by default in Mesa 26.3, I ran some comparison benchmarks to see how far Intel Arc B-Series Battlemage performance has evolved on Linux over the past year. In this year-end article is showing how the I...",
+    "summary": "Igalia engineer Melissa Wen has been working on improving high dynamic range (HDR) support for AMD graphics on Linux in cooperation with Valve and AMD. In a New Year's Eve blog post, she outlined the latest happenings in this area focused on fixing different issues around the HDR...",
     "tags": [
       "Linux & Open Source",
       "Phoronix",
       "Global Tech"
     ],
-    "content": "\n                      <p>Motivated by the recent, impressive performance gains for Intel&#x27;s Jay compiler by default in Mesa 26.3, I ran some comparison benchmarks to see how far Intel Arc B-Series Battlemage performance has evolved on Linux over the past year. In this year-end article is showing how the Intel Arc B580 Linux gaming and graphics performance has evolved since late 2025 with Ubuntu 25.10.</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>Phoronix</em> in Chicago, Illinois, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.phoronix.com/review/intel-arc-battlemage-linux-2026\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on Phoronix &rarr;\n                        </a>\n                      </div>\n                    "
+    "content": "\n                      <p>Igalia engineer Melissa Wen has been working on improving high dynamic range (HDR) support for AMD graphics on Linux in cooperation with Valve and AMD. In a New Year&#x27;s Eve blog post, she outlined the latest happenings in this area focused on fixing different issues around the HDR support</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>Phoronix</em> in Chicago, Illinois, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.phoronix.com/news/AMDGPU-HDR-Better-2027\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on Phoronix &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
-    "id": "security-vulnerabilities-vibe-coding-arch-linux-malware",
-    "title": "Security Vulnerabilities, Vibe Coding & Arch Linux Malware Topping 2026 Open-Source News",
+    "id": "systemd-s-security-model-documented-with-what-constitut",
+    "title": "systemd's Security Model Documented With What Constitutes A Security Vulnerability",
     "category": "Linux & Open Source",
-    "date": "December 31, 2026",
-    "isoDate": "2026-12-31",
+    "date": "January 01, 2027",
+    "isoDate": "2027-01-01",
     "readTime": "3 min read",
     "author": "Phoronix Editorial",
     "source": "Phoronix",
     "location": "Chicago, Illinois, USA",
-    "sourceUrl": "https://www.phoronix.com/news/Top-Linux-News-2026",
+    "sourceUrl": "https://www.phoronix.com/news/systemd-Security-Model",
     "imageUrl": "https://images.unsplash.com/photo-1629654297299-c8506221ca97?auto=format&fit=crop&w=1000&q=80",
     "featured": false,
-    "summary": "With 3,505 original news articles published so far this year on Phoronix, here is a look back at the most popular open-source and Linux news for the year. This year was dominated by AI-driven security vulnerabilities, debates over AI usage and vibe coding in the open-source world...",
+    "summary": "Lennart Poettering has kicked off the New Year with some new documentation for systemd",
     "tags": [
       "Linux & Open Source",
       "Phoronix",
       "Global Tech"
     ],
-    "content": "\n                      <p>With 3,505 original news articles published so far this year on Phoronix, here is a look back at the most popular open-source and Linux news for the year. This year was dominated by AI-driven security vulnerabilities, debates over AI usage and vibe coding in the open-source world, Arch Linux malware, and other Linux kernel happenings</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>Phoronix</em> in Chicago, Illinois, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.phoronix.com/news/Top-Linux-News-2026\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on Phoronix &rarr;\n                        </a>\n                      </div>\n                    "
+    "content": "\n                      <p>Lennart Poettering has kicked off the New Year with some new documentation for systemd</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>Phoronix</em> in Chicago, Illinois, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.phoronix.com/news/systemd-Security-Model\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on Phoronix &rarr;\n                        </a>\n                      </div>\n                    "
   }
 ];
 
