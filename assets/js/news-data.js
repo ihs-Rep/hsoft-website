@@ -8,7 +8,7 @@
  * - Phoronix, Kernel.org (Linux & Systems Architecture)
  * - Ars Technica, The Register (Enterprise Cloud & Networking)
  * 
- * Last Editorial Sync: January 02, 2027 05:10:11 UTC
+ * Last Editorial Sync: January 02, 2027 17:57:19 UTC
  */
 
 const NEWS_DATA = [
@@ -101,8 +101,8 @@ const NEWS_DATA = [
     "content": "\n          <p>The Data Protection Authority of Sri Lanka has published its comprehensive operational guidelines for enterprise data processors under the provisions of the Personal Data Protection Act (PDPA).</p>\n          \n          <h2>Workstation Privacy &amp; Offline Storage</h2>\n          <p>Organizations managing customer archives are strongly encouraged to deploy local offline backup solutions, eliminating unnecessary cloud exposure and safeguarding confidential user records through client-side encryption.</p>\n        "
   },
   {
-    "id": "new-d0wnp0ur-exploit-kit-targets-ios-27-users-through-h",
-    "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+    "id": "projectdiscovery-reveals-how-its-ai-agents-chained-gith",
+    "title": "ProjectDiscovery Reveals How Its AI Agents Chained GitHub Actions Flaws to Gain Cloud RCE",
     "category": "Cybersecurity",
     "date": "January 02, 2027",
     "isoDate": "2027-01-02",
@@ -110,79 +110,121 @@ const NEWS_DATA = [
     "author": "The Hacker News Editorial",
     "source": "The Hacker News",
     "location": "San Francisco, California, USA",
-    "sourceUrl": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEienoTZqoDvHNMTJBl2YUTBByM-WUgs8Bz8XG4m_kJRg1_u2TWpQeOj3HNiwV9WBiV9cgBBoOYnfbUdTE7vHE2usj31TlLhnphMYfNO1zgPmtsdzVCnOJ4poXbPYiJLV-n09hy1IelhtgEnKe9dYc7i67gkYApIyWauriqGKRrkFaY6FOaox62X2UFMFpgm/s1600/1000136613.jpg",
+    "sourceUrl": "https://thehackernews.com/2027/01/projectdiscovery-reveals-how-its-ai.html",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjYx7ugomxYbhsQbc426Fd1wkplu0KrWXZvGTrRhNK-x0laqtQYApsfQ1YzGT7OoWoa-6WSnPB2uFUgsWlwlMZbcmg2eXRGEzn22NDeVb7FJVlmGYrOCD6IQOAwtCmEHOvI6LQRJNet2QiALUXcBolDCJBKXWnzQNaT3mVR7bvM9r3rJxNsLYCtSajeuNUy/s1600/project.png",
     "featured": false,
-    "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit chai...",
+    "summary": "ProjectDiscovery has disclosed that artificial intelligence (AI) agents associated with its Neo autonomous AI security platform identified and exploited a number of security vulnerabilities to obtain code execution and push malicious code into \"nuclei-templates.\" In a post-mortem...",
     "tags": [
       "Cybersecurity",
       "The Hacker News",
       "Global Tech"
     ],
-    "content": "\n                      <p>The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple&#x27;s Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on which it&#x27;s based. Specifically, it leverages a working exploit for CVE-2026-132519 that was</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>The Hacker News</em> in San Francisco, California, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on The Hacker News &rarr;\n                        </a>\n                      </div>\n                    "
+    "content": "\n                      <p>ProjectDiscovery has disclosed that artificial intelligence (AI) agents associated with its Neo autonomous AI security platform identified and exploited a number of security vulnerabilities to obtain code execution and push malicious code into &quot;nuclei-templates.&quot; In a post-mortem report published on January 1, 2027, ProjectDiscovery said it ran a red team test against its own infrastructure on</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>The Hacker News</em> in San Francisco, California, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://thehackernews.com/2027/01/projectdiscovery-reveals-how-its-ai.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on The Hacker News &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
-    "id": "ai-powered-autonomous-pentesting-in-2027-why-proof-of-e",
-    "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+    "id": "foxit-breach-may-have-exposed-identity-provider-credent",
+    "title": "Foxit Breach May Have Exposed Identity Provider Credentials for Up to 5,000 Organizations",
     "category": "Cybersecurity",
-    "date": "January 01, 2027",
-    "isoDate": "2027-01-01",
+    "date": "January 02, 2027",
+    "isoDate": "2027-01-02",
     "readTime": "3 min read",
     "author": "The Hacker News Editorial",
     "source": "The Hacker News",
     "location": "San Francisco, California, USA",
-    "sourceUrl": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiIw9b-L8QkocMTgsIrUYkcz1tBTZu4jhNIeT34U3Qipjdhm7tKFTAxzyM5D4dxLSdwojvQqAW4bnA1e5ShcyDwaAsjbpWKkiEyiJmG6nHuZdUhrRg_YiXcUkLFe6PuqCJlhBL4rD-aonmjQ0oLB-CkxyvcQw0PEyFZq2Lgyg-GNRSD2c5M-xzzcLMDwSo/s1600/breachlocks.jpg",
+    "sourceUrl": "https://thehackernews.com/2027/01/foxit-breach-may-have-exposed-identity.html",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj944LpFjPVGQ0AocmMg68RzU3GHYaJC4CZD4Ev90tYYyiCphrpBkkzd6MDYXa64n2csO2siwuOdWBO9g87m-JDTxZe4lJn0TKlSDpI7iljikYbHHU1WDHKcUGt4CPuNABdPvyB6PKA_DjwLhx2i5-uJS3FZil6_1DitxLSlKUXYjKHVcN427cknSRtKE7u/s1600/foxit.png",
     "featured": false,
-    "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetrati...",
+    "summary": "Foxit is recommending that users change their Foxit Account password immediately, as an ongoing investigation has identified unauthorized activity involving a number of its products, including Foxit eSign, Foxit Account, and certain internal systems, in addition to Foxit Admin Co...",
     "tags": [
       "Cybersecurity",
       "The Hacker News",
       "Global Tech"
     ],
-    "content": "\n                      <p>Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the pace of new application updates and releases, infrastructure changes, and</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>The Hacker News</em> in San Francisco, California, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on The Hacker News &rarr;\n                        </a>\n                      </div>\n                    "
+    "content": "\n                      <p>Foxit is recommending that users change their Foxit Account password immediately, as an ongoing investigation has identified unauthorized activity involving a number of its products, including Foxit eSign, Foxit Account, and certain internal systems, in addition to Foxit Admin Console. The scope of the breach is below - Sign-on configuration information for about 11,000 customer</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>The Hacker News</em> in San Francisco, California, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://thehackernews.com/2027/01/foxit-breach-may-have-exposed-identity.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on The Hacker News &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
-    "id": "projectdiscovery-s-own-ai-agents-push-credential-steali",
-    "title": "ProjectDiscovery\u2019s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+    "id": "alby-confirms-bitcoin-theft-from-cloud-wallets-tells-li",
+    "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
     "category": "Cybersecurity",
-    "date": "January 01, 2027",
-    "isoDate": "2027-01-01",
+    "date": "January 02, 2027",
+    "isoDate": "2027-01-02",
     "readTime": "3 min read",
     "author": "The Hacker News Editorial",
     "source": "The Hacker News",
     "location": "San Francisco, California, USA",
-    "sourceUrl": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1UeENH2qg1X8_9Hw18tTMEMdPh2O3aTgxf5s5v18h6d6kuMY2zvGw3JjhLOsld8DiUrfOUdExcDsrmjrHM8n3ZfcT2pDHtUDgFS7o4AZeV6gcT_XeVRh4_M6FIc0OCrWgmckUiL6QK0ZM8y5V9Ylni3PV9j3q6dL3P3agv0yvlf_M3FYT4ZyN8gFevs2R/s1600/1000136522.png",
+    "sourceUrl": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjhbirNOEVramVuKXPhhgo7ZjWf2KZi1JV_iijqpAWeeufwzRWHzwuF4F3LYA5GxlpIPBiFBSe3ByH72mRV0VVLrRZpJQgKfBl1Yk0HvX8IgWYRWNE-C-TMWT4CloKVWMmXqHqWxJcMYxCJb3RmUQUElII3wnpJ0cDx3uG2nYWyxkZ4vgkXW6g9V3HUYSE/s1600/alby.jpg",
     "featured": false,
-    "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious...",
+    "summary": "Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and \"funds have been drained\" from some customers of its Alby Cloud hosting service, it said today. As a precaution, it also urged anyone who runs Alby Hub on ...",
     "tags": [
       "Cybersecurity",
       "The Hacker News",
       "Global Tech"
     ],
-    "content": "\n                      <p>ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own &quot;Hugging Face moment&quot; after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates. The cybersecurity company blamed the incident on an internal red team exercise and</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>The Hacker News</em> in San Francisco, California, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on The Hacker News &rarr;\n                        </a>\n                      </div>\n                    "
+    "content": "\n                      <p>Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and &quot;funds have been drained&quot; from some customers of its Alby Cloud hosting service, it said today. As a precaution, it also urged anyone who runs Alby Hub on their own hardware and has a linked Alby account to shut down the wallet for now. The company took its own services</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>The Hacker News</em> in San Francisco, California, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on The Hacker News &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
-    "id": "anthropic-admits-sharing-claude-chat-titles-with-fraud-",
-    "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+    "id": "hackers-harvest-23-900-whatsapp-business-tokens-to-text",
+    "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
     "category": "Cybersecurity",
-    "date": "January 01, 2027",
-    "isoDate": "2027-01-01",
+    "date": "January 02, 2027",
+    "isoDate": "2027-01-02",
     "readTime": "3 min read",
     "author": "The Hacker News Editorial",
     "source": "The Hacker News",
     "location": "San Francisco, California, USA",
-    "sourceUrl": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQxKnpX6dxunqysy-rtmzJUg6IOMq0YPOlTHRW3TC0e4x0dCK87oXUcoz-FHNtOm4qUyfDVivu3FdxJ1-V4NOefRoWSh1zhGx8ZOUAuPJSRAI275nPDNPOl9R03Fkz-HSYqNwh0p85w2lNAakMEEiqN8HYLtlLJ9OWu2kSs9s-Pihjw8oFHE8TEP0lpRM7/s1600/1000136519.jpg",
+    "sourceUrl": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2tEQK1DaontcFOgcOf0ypS-PygYon5mfM_9-zZf9NdYyHcRaQVbk1JPQAC45Bs_pNtbU4jh7rXggzGMJnIA9-zhPVc3Dm0n7UqD_Gf9WuxZOL814ZFNV9SGIunebYK8CZKJdYyHQaps_oacSt1u4ob9XXgUH63m8nZOEuHBE2M-PHBpdfKxK_ZzU3Yp8/s1600/bbg-banks.jpg",
     "featured": false,
-    "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we unintentionally sent c...",
+    "summary": "Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using credentials collected in an ongoing campaign against the providers that send messages for businesses, cybersecurity company CloudSEK said today. A message sent with a sto...",
     "tags": [
       "Cybersecurity",
       "The Hacker News",
       "Global Tech"
     ],
-    "content": "\n                      <p>Anthropic has confirmed that it &quot;unintentionally&quot; transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. &quot;We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud,&quot; the artificial</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>The Hacker News</em> in San Francisco, California, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on The Hacker News &rarr;\n                        </a>\n                      </div>\n                    "
+    "content": "\n                      <p>Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using credentials collected in an ongoing campaign against the providers that send messages for businesses, cybersecurity company CloudSEK said today. A message sent with a stolen credential lands in the customer&#x27;s existing chat with that organization, under its real name and, on verified</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>The Hacker News</em> in San Francisco, California, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on The Hacker News &rarr;\n                        </a>\n                      </div>\n                    "
+  },
+  {
+    "id": "roblox-warns-of-malicious-games-that-can-hack-players-w",
+    "title": "Roblox warns of malicious games that can hack players' Windows PCs",
+    "category": "Cybersecurity",
+    "date": "January 02, 2027",
+    "isoDate": "2027-01-02",
+    "readTime": "3 min read",
+    "author": "BleepingComputer Editorial",
+    "source": "BleepingComputer",
+    "location": "New York City, New York, USA",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/",
+    "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1000&q=80",
+    "featured": false,
+    "summary": "Roblox is warning players that attackers exploited remote code execution (RCE) vulnerabilities in malicious games to execute code on Windows computers, potentially stealing login credentials and installing malware.",
+    "tags": [
+      "Cybersecurity",
+      "BleepingComputer",
+      "Global Tech"
+    ],
+    "content": "\n                      <p>Roblox is warning players that attackers exploited remote code execution (RCE) vulnerabilities in malicious games to execute code on Windows computers, potentially stealing login credentials and installing malware.</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>BleepingComputer</em> in New York City, New York, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on BleepingComputer &rarr;\n                        </a>\n                      </div>\n                    "
+  },
+  {
+    "id": "the-biggest-cybersecurity-and-cyberattack-stories-of-20",
+    "title": "The biggest cybersecurity and cyberattack stories of 2026",
+    "category": "Cybersecurity",
+    "date": "January 02, 2027",
+    "isoDate": "2027-01-02",
+    "readTime": "3 min read",
+    "author": "BleepingComputer Editorial",
+    "source": "BleepingComputer",
+    "location": "New York City, New York, USA",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
+    "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1000&q=80",
+    "featured": false,
+    "summary": "2026 marked a transformation in cybersecurity, with the emergence of autonomous AI-powered cyberattacks, widespread software supply-chain attacks, data breaches, and an unprecedented increase in discovered security vulnerabilities. This article covers 15 of what BleepingComputer ...",
+    "tags": [
+      "Cybersecurity",
+      "BleepingComputer",
+      "Global Tech"
+    ],
+    "content": "\n                      <p>2026 marked a transformation in cybersecurity, with the emergence of autonomous AI-powered cyberattacks, widespread software supply-chain attacks, data breaches, and an unprecedented increase in discovered security vulnerabilities. This article covers 15 of what BleepingComputer believes are the most impactful cybersecurity stories.</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>BleepingComputer</em> in New York City, New York, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on BleepingComputer &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
     "id": "new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-s",
@@ -227,46 +269,46 @@ const NEWS_DATA = [
     "content": "\n                      <p>Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence.</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>BleepingComputer</em> in New York City, New York, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on BleepingComputer &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
-    "id": "anthropic-confirms-failed-cyberattacks-amid-google-ai-b",
-    "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
-    "category": "Cybersecurity",
-    "date": "December 31, 2026",
-    "isoDate": "2026-12-31",
+    "id": "kde-plasma-6-9-screen-locker-consuming-less-ram-other-n",
+    "title": "KDE Plasma 6.9 Screen Locker Consuming Less RAM, Other Nice Improvements",
+    "category": "Linux & Open Source",
+    "date": "January 02, 2027",
+    "isoDate": "2027-01-02",
     "readTime": "3 min read",
-    "author": "BleepingComputer Editorial",
-    "source": "BleepingComputer",
-    "location": "New York City, New York, USA",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
-    "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1000&q=80",
+    "author": "Phoronix Editorial",
+    "source": "Phoronix",
+    "location": "Chicago, Illinois, USA",
+    "sourceUrl": "https://www.phoronix.com/news/Plasma-6.9-Locker-Less-RAM",
+    "imageUrl": "https://images.unsplash.com/photo-1629654297299-c8506221ca97?auto=format&fit=crop&w=1000&q=80",
     "featured": false,
-    "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models.",
+    "summary": "After taking a break during the holidays, This Week in Plasma is back in the swing of things to document some of the interesting Plasma 6.9 changes made by developers at the end of 2026",
     "tags": [
-      "Cybersecurity",
-      "BleepingComputer",
+      "Linux & Open Source",
+      "Phoronix",
       "Global Tech"
     ],
-    "content": "\n                      <p>Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models.</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>BleepingComputer</em> in New York City, New York, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on BleepingComputer &rarr;\n                        </a>\n                      </div>\n                    "
+    "content": "\n                      <p>After taking a break during the holidays, This Week in Plasma is back in the swing of things to document some of the interesting Plasma 6.9 changes made by developers at the end of 2026</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>Phoronix</em> in Chicago, Illinois, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.phoronix.com/news/Plasma-6.9-Locker-Less-RAM\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on Phoronix &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
-    "id": "vail-resorts-data-breach-exposed-personal-info-of-8-9-m",
-    "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
-    "category": "Cybersecurity",
-    "date": "December 31, 2026",
-    "isoDate": "2026-12-31",
+    "id": "mold-3-2-released-with-experimental-mingw-w64-support-w",
+    "title": "Mold 3.2 Released With Experimental MinGW-w64 Support, Windows ARM64 Program Linking",
+    "category": "Linux & Open Source",
+    "date": "January 02, 2027",
+    "isoDate": "2027-01-02",
     "readTime": "3 min read",
-    "author": "BleepingComputer Editorial",
-    "source": "BleepingComputer",
-    "location": "New York City, New York, USA",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
-    "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1000&q=80",
+    "author": "Phoronix Editorial",
+    "source": "Phoronix",
+    "location": "Chicago, Illinois, USA",
+    "sourceUrl": "https://www.phoronix.com/news/Mold-3.2",
+    "imageUrl": "https://images.unsplash.com/photo-1629654297299-c8506221ca97?auto=format&fit=crop&w=1000&q=80",
     "featured": false,
-    "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data.",
+    "summary": "Debuting back in October was Mold 3.0 as the Rust rewrite to this high performance linker. On Christmas Eve was then Mold 3.1 with expanding the linker's support to macOS and Windows following the big rewrite. Out today is already Mold 3.2 with more features",
     "tags": [
-      "Cybersecurity",
-      "BleepingComputer",
+      "Linux & Open Source",
+      "Phoronix",
       "Global Tech"
     ],
-    "content": "\n                      <p>Nearly 9 million email addresses from Vail Resorts&#x27; systems have been leaked after the Inception extortion gang published stolen data.</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>BleepingComputer</em> in New York City, New York, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on BleepingComputer &rarr;\n                        </a>\n                      </div>\n                    "
+    "content": "\n                      <p>Debuting back in October was Mold 3.0 as the Rust rewrite to this high performance linker. On Christmas Eve was then Mold 3.1 with expanding the linker&#x27;s support to macOS and Windows following the big rewrite. Out today is already Mold 3.2 with more features</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>Phoronix</em> in Chicago, Illinois, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.phoronix.com/news/Mold-3.2\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on Phoronix &rarr;\n                        </a>\n                      </div>\n                    "
   },
   {
     "id": "steam-on-linux-ends-2026-with-4-4-marketshare",
@@ -288,48 +330,6 @@ const NEWS_DATA = [
       "Global Tech"
     ],
     "content": "\n                      <p>Valve today updated the Steam Survey with the results for December 2026. Steam on Linux ended the year with a nice bump to its userbase</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>Phoronix</em> in Chicago, Illinois, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.phoronix.com/news/Steam-Survey-December-2026\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on Phoronix &rarr;\n                        </a>\n                      </div>\n                    "
-  },
-  {
-    "id": "microsoft-triples-the-size-of-their-hyper-v-azure-linux",
-    "title": "Microsoft Triples The Size Of Their Hyper-V / Azure Linux Maintainer Team",
-    "category": "Linux & Open Source",
-    "date": "January 01, 2027",
-    "isoDate": "2027-01-01",
-    "readTime": "3 min read",
-    "author": "Phoronix Editorial",
-    "source": "Phoronix",
-    "location": "Chicago, Illinois, USA",
-    "sourceUrl": "https://www.phoronix.com/news/Microsoft-More-Hyper-V-Linux",
-    "imageUrl": "https://images.unsplash.com/photo-1629654297299-c8506221ca97?auto=format&fit=crop&w=1000&q=80",
-    "featured": false,
-    "summary": "Don't expect Microsoft to slow down their open-source/Linux contributions in 2027, especially as it pertains to Hyper-V and in turn their Azure infrastructure where Linux continues to dominate among their customers. In newly-merged changes for Linux 7.5, the Microsoft Hyper-V/Azu...",
-    "tags": [
-      "Linux & Open Source",
-      "Phoronix",
-      "Global Tech"
-    ],
-    "content": "\n                      <p>Don&#x27;t expect Microsoft to slow down their open-source/Linux contributions in 2027, especially as it pertains to Hyper-V and in turn their Azure infrastructure where Linux continues to dominate among their customers. In newly-merged changes for Linux 7.5, the Microsoft Hyper-V/Azure maintainership team has been nearly tripled</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>Phoronix</em> in Chicago, Illinois, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.phoronix.com/news/Microsoft-More-Hyper-V-Linux\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on Phoronix &rarr;\n                        </a>\n                      </div>\n                    "
-  },
-  {
-    "id": "linux-7-5-continues-hardening-the-network-code-against-",
-    "title": "Linux 7.5 Continues Hardening The Network Code Against Malicious APs",
-    "category": "Linux & Open Source",
-    "date": "January 01, 2027",
-    "isoDate": "2027-01-01",
-    "readTime": "3 min read",
-    "author": "Phoronix Editorial",
-    "source": "Phoronix",
-    "location": "Chicago, Illinois, USA",
-    "sourceUrl": "https://www.phoronix.com/news/Linux-7.5-More-Networking",
-    "imageUrl": "https://images.unsplash.com/photo-1629654297299-c8506221ca97?auto=format&fit=crop&w=1000&q=80",
-    "featured": false,
-    "summary": "Fueled on by AI/LLMs, in recent months the Linux networking subsystem and the various WiFi drivers have seen various fixes to protect against malicious access points. That work has continued with Linux 7.5 seeing more hardening against malicious WiFi APs",
-    "tags": [
-      "Linux & Open Source",
-      "Phoronix",
-      "Global Tech"
-    ],
-    "content": "\n                      <p>Fueled on by AI/LLMs, in recent months the Linux networking subsystem and the various WiFi drivers have seen various fixes to protect against malicious access points. That work has continued with Linux 7.5 seeing more hardening against malicious WiFi APs</p>\n                      <h2>Technical Context &amp; Enterprise Impact</h2>\n                      <p>This advisory reflects evolving cyberthreats and software systems updates across modern computing infrastructure. System administrators and desktop users are advised to verify relevant endpoints and reference official source documentation.</p>\n                      <p><strong>Primary Source:</strong> Published by <em>Phoronix</em> in Chicago, Illinois, USA.</p>\n                      <div style=\"margin-top: 1.5rem;\">\n                        <a href=\"https://www.phoronix.com/news/Linux-7.5-More-Networking\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary btn-sm\">\n                          Read Original Story on Phoronix &rarr;\n                        </a>\n                      </div>\n                    "
   }
 ];
 
